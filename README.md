@@ -1,6 +1,8 @@
 # port-queue-optimizer
 
-Proyek ini mempersiapkan simulasi penjadwalan perjalanan truk kontainer dari Pelabuhan Tanjung Perak, Surabaya. Tahap saat ini mencakup preprocessing OpenStreetMap untuk memperoleh jarak dan estimasi waktu tempuh pergi-pulang antara depot dan calon pelanggan.
+Proyek ini mempersiapkan simulasi penjadwalan truk kontainer dari Pelabuhan Tanjung Perak, Surabaya, untuk pengembangan Genetic Algorithm (GA). Data perjalanan OpenStreetMap dan acuan parameter Daily Drayage sudah digunakan untuk membentuk dua instance sintetis yang lolos validasi kelayakan.
+
+Metode, asumsi, skema file, dan hasil pengujian dijelaskan di [Dokumentasi preprocessing dan dataset sintetis](docs/PREPROCESSING.md).
 
 ## Tim Pengembang
 
@@ -17,15 +19,22 @@ Proyek ini mempersiapkan simulasi penjadwalan perjalanan truk kontainer dari Pel
 ```text
 preprocessing/
 ├── preprocessing_osm.ipynb
+├── preprocessing_daily_drayage.ipynb
 ├── requirements.txt
 ├── data/
 │   ├── osm/                  # GeoJSON dan jaringan jalan GraphML
 │   └── benchmark/            # Workbook referensi Daily Drayage
-├── hasil_preprocessing/      # CSV depot, pelanggan, dan perjalanan
+├── hasil_preprocessing/      # Hasil OSM dan parameter Daily Drayage
 └── legacy/                   # Notebook eksplorasi lama, peta, dan CSV awal
+synthetic/
+├── synthetic_generation.ipynb
+├── validate_instance.py
+└── instances/
+    ├── tiny/
+    └── baseline_100/
 ```
 
-## Menjalankan preprocessing
+## Menjalankan notebook
 
 Gunakan Python 3.13. Dari root repositori, pasang dependensi untuk kernel notebook.
 
@@ -33,21 +42,29 @@ Gunakan Python 3.13. Dari root repositori, pasang dependensi untuk kernel notebo
 python -m pip install -r preprocessing/requirements.txt
 ```
 
-Buka [notebook preprocessing](preprocessing/preprocessing_osm.ipynb) di VS Code atau Jupyter, pilih kernel tersebut, lalu jalankan **Run All**. Notebook membaca snapshot lokal dari `data/osm/` di dalam `preprocessing/` dan menulis tiga CSV ke `hasil_preprocessing/`. Workbook benchmark disimpan sebagai referensi tahap penjadwalan.
+Pilih kernel Python tersebut di VS Code atau Jupyter dan jalankan notebook secara berurutan.
+
+1. [Preprocessing OpenStreetMap](preprocessing/preprocessing_osm.ipynb) membaca snapshot lokal, membentuk data perjalanan, dan menyimpan graph berbobot serta konfigurasi preprocessing.
+2. [Preprocessing Daily Drayage](preprocessing/preprocessing_daily_drayage.ipynb) memeriksa workbook dan menyimpan [parameter benchmark dan simulasi](preprocessing/hasil_preprocessing/daily_drayage_parameters.json). Lokasi pelanggan tetap berasal dari OSM.
+3. [Synthetic generation](synthetic/synthetic_generation.ipynb) membuat dua instance dari perjalanan OSM dan parameter simulasi. Notebook memuat ulang file hasil, memvalidasi jadwal, dan menampilkan distribusi serta Gantt chart.
 
 | Hasil | Isi |
 | --- | --- |
 | [depot_snapped.csv](preprocessing/hasil_preprocessing/depot_snapped.csv) | Titik depot dan node jaringan jalan terpilih |
 | [customers_snapped.csv](preprocessing/hasil_preprocessing/customers_snapped.csv) | 110 kandidat pelanggan, node awal, dan node akhir |
 | [travel_data.csv](preprocessing/hasil_preprocessing/travel_data.csv) | Jarak dalam meter dan estimasi waktu dalam menit, untuk kedua arah pada 110 pelanggan |
+| [road_network_processed.graphml.gz](preprocessing/hasil_preprocessing/road_network_processed.graphml.gz) | Graph berarah dengan panjang edge dalam meter dan bobot waktu dalam detik |
+| [preprocessing_config.json](preprocessing/hasil_preprocessing/preprocessing_config.json) | Asumsi kecepatan dalam km/jam, depot, versi library, dan checksum data |
 
 Semua pelanggan memiliki rute pergi-pulang yang valid pada jaringan simulasi. C084 dipetakan ulang ke node yang terhubung dua arah dengan depot. Estimasi waktu menggunakan atribut dan asumsi kecepatan jaringan jalan. Data peta © kontributor OpenStreetMap. [Atribusi OpenStreetMap](https://www.openstreetmap.org/copyright)
 
-## Tahap penjadwalan
+## Instance penjadwalan
 
-Rencana berikutnya adalah membuat instance kecil dengan order, armada, durasi layanan, dan batas waktu. Jadwal acuan diperlukan untuk menguji kelayakan sebelum implementasi dan perbandingan GA, GWO, dan hybrid. Objektif usulan memprioritaskan jumlah kendaraan, kemudian total rentang waktu aktif kendaraan. Total jarak tetap jika order, depot, dan rute tiap perjalanan sudah ditetapkan.
+Tiny berisi 8 order dan baseline berisi 100 order. Keduanya memakai shift 540 menit, loading dan pelayanan masing-masing 15 menit, serta return handling 10 menit. Sebanyak 75% order mendapat window 60 menit untuk awal pelayanan. Armada tersedia ditentukan dari jadwal acuan LPT plus satu kendaraan cadangan.
+
+Tiap folder instance mempunyai `orders.csv`, `vehicles.csv`, `scenario_config.json`, dan `reference_schedule.csv`. Tiga file pertama merupakan masukan untuk GA. Jadwal acuan dipakai untuk membuktikan kelayakan dan disimpan terpisah dari masukan tersebut. Baseline memakai 17 kendaraan pada jadwal acuan, dengan lower bound 16 dan 18 kendaraan tersedia. Jumlah minimum kendaraan masih perlu diuji. Objektif usulan memprioritaskan jumlah kendaraan, kemudian total rentang waktu aktif kendaraan.
 
 ## Referensi Paper
 
-- Inspirasi pendekatan hybrid GA–GWO dari penjadwalan komputasi awan. [Behera dan Sobhanayak, Journal of Parallel and Distributed Computing](https://www.sciencedirect.com/science/article/pii/S0743731523001363)
+- Referensi metodologi penjadwalan drayage. Model lokal memakai satu depot dan hard time window pelanggan. Model paper juga membahas appointment terminal dan separation mode. [Huang et al. (2024)](https://doi.org/10.1016/j.cie.2024.110307)
 - Referensi workbook Daily Drayage. [Daily Drayage Problem](https://zenodo.org/records/18071390)

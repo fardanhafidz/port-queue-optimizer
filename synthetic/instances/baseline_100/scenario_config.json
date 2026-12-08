@@ -1,0 +1,22 @@
+{
+  "instance_id": "baseline_100",
+  "seed": 42,
+  "n_orders": 100,
+  "time_unit": "minute",
+  "planning_horizon_min": 540,
+  "loading_min": 15,
+  "service_min": 15,
+  "return_handling_min": 10,
+  "time_window_width_min": 60,
+  "time_window_coverage": 0.75,
+  "fleet_lower_bound": 16,
+  "vehicles_available": 18,
+  "fleet_strategy": "workload lower bound, LPT feasibility, one spare",
+  "customer_sampling": "uniform with replacement",
+  "random_idle_cap_min": 10,
+  "depot_node": 6794875720,
+  "sources": {
+    "travel_data_sha256": "fd52420904f376baa26bc31ba0acbfbed29759e5b78de575010854503ecfe76a",
+    "parameters_sha256": "10383d005d2348239d655d08802d679d287075747788485b6b427f47a13989ab"
+  }
+}
