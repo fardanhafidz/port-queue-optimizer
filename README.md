@@ -32,6 +32,12 @@ synthetic/
 └── instances/
     ├── tiny/
     └── baseline_100/
+scheduler/
+├── cli.py
+├── data.py
+├── decoder.py
+├── ga.py
+└── routes.py
 ```
 
 ## Menjalankan notebook
@@ -63,6 +69,52 @@ Semua pelanggan memiliki rute pergi-pulang yang valid pada jaringan simulasi. C0
 Tiny berisi 8 order dan baseline berisi 100 order. Keduanya memakai shift 540 menit, loading dan pelayanan masing-masing 15 menit, serta return handling 10 menit. Sebanyak 75% order mendapat window 60 menit untuk awal pelayanan. Armada tersedia ditentukan dari jadwal acuan LPT plus satu kendaraan cadangan.
 
 Tiap folder instance mempunyai `orders.csv`, `vehicles.csv`, `scenario_config.json`, dan `reference_schedule.csv`. Tiga file pertama merupakan masukan untuk GA. Jadwal acuan dipakai untuk membuktikan kelayakan dan disimpan terpisah dari masukan tersebut. Baseline memakai 17 kendaraan pada jadwal acuan, dengan lower bound 16 dan 18 kendaraan tersedia. Jumlah minimum kendaraan masih perlu diuji. Objektif usulan memprioritaskan jumlah kendaraan, kemudian total rentang waktu aktif kendaraan.
+
+## Implementasi awal GA
+
+Paket `scheduler/` memuat loader instance, decoder, Genetic Algorithm, dan animasi rute. Chromosome berupa permutation `order_id`; decoder menentukan pembagian kendaraan. Dua decoder tersedia:
+
+- `append`: cepat, dipakai di dalam GA.
+- `insertion`: lebih lambat, mencoba semua posisi sisip pada truk yang sudah dipakai.
+
+Contoh menjalankan instance `tiny` dan membuat GIF:
+
+```bash
+python -m scheduler.cli \
+  --instance synthetic/instances/tiny \
+  --population 100 --generations 200 --patience 50 \
+  --seed 7 --runs 1 \
+  --out results/tiny --animate --frames 80 --fps 10
+```
+
+Untuk `baseline_100`, gunakan decoder insertion dan parameter kecil saat pengembangan:
+
+```bash
+python -m scheduler.cli \
+  --instance synthetic/instances/baseline_100 \
+  --population 12 --generations 12 --patience 5 \
+  --seed 42 --runs 1 --decoder insertion \
+  --out results/baseline_100
+```
+
+Smoke test yang sudah dijalankan:
+
+| Instance | Decoder | Hasil |
+| --- | --- | --- |
+| `tiny` | `append` | 2 truk, active span 651,9256 menit; ini sama dengan lower bound |
+| `baseline_100` | `insertion` | 17 truk, active span 8.576,023 menit; 16 truk masih lower bound |
+
+Hasil yang ditulis ke folder `--out`:
+
+| Berkas | Isi |
+| --- | --- |
+| `best_schedule.csv` | Jadwal terbaik: order, kendaraan, mulai loading, mulai layanan, selesai |
+| `ga_history.csv` | Fitness terbaik dan rata-rata per generasi untuk setiap run |
+| `run_summary.json` | Parameter, fitness, hasil validasi, dan ringkasan setiap run |
+| `schedule.gif` | Animasi pergerakan truk pada jaringan jalan |
+| `schedule_preview.png` | Cuplikan frame tengah animasi |
+
+Gunakan `--decoder insertion` atau `--polish` bila ingin decoder yang lebih agresif dalam menghemat kendaraan. `reference_schedule.csv` bukan solusi optimal; jadwal acuan hanya membuktikan kelayakan dan masih mengandung jeda acak.
 
 ## Referensi Paper
 
