@@ -1,0 +1,22 @@
+# Dokumentasi lokal
+/docs/
+
+# Cache Python, Jupyter, dan OSMnx
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+cache/
+
+# Environment lokal
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Arsip lokal dan metadata sistem operasi
+/synthetic.zip
+Thumbs.db
+.DS_Store
