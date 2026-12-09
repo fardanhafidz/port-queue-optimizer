@@ -1,0 +1,56 @@
+{
+  "instance": "tiny",
+  "seed": 7,
+  "decoder": "append",
+  "polished": false,
+  "config": {
+    "population_size": 100,
+    "generations": 200,
+    "tournament_size": 3,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.1,
+    "elitism": 2,
+    "patience": 50
+  },
+  "best_fitness": [
+    0,
+    0,
+    2,
+    651.925551975
+  ],
+  "unserved_orders": [],
+  "vehicles_used": [
+    "V001",
+    "V002"
+  ],
+  "active_span_min": 651.925551975,
+  "makespan_min": 330.500937868,
+  "validation": {
+    "n_orders": 8,
+    "unique_customers": 8,
+    "workload_min": 651.925551975,
+    "trip_min": 60.315269113,
+    "trip_mean": 81.490693996875,
+    "trip_max": 91.890366516,
+    "fleet_lower_bound": 2,
+    "vehicles_available": 3,
+    "reference_vehicles_used": 2,
+    "reference_makespan_min": 330.500937868,
+    "reference_active_span_min": 651.925551975,
+    "restricted_orders": 6,
+    "feasible": true
+  },
+  "runs": [
+    {
+      "seed": 7,
+      "fitness": [
+        0,
+        0,
+        2,
+        651.925551975
+      ],
+      "generations_run": 53,
+      "unique_evaluations": 2305
+    }
+  ]
+}

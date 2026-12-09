@@ -1,0 +1,40 @@
+{
+  "depot_osm_id": "way/138096139",
+  "depot_node": 6794875720,
+  "depot_snap_distance_m": 530.82,
+  "customer_count": 110,
+  "graph_nodes": 70540,
+  "graph_edges": 172004,
+  "removed_invalid_speed_edges": 30,
+  "snapping_method": "nearest_node_with_round_trip_resnap",
+  "routing_weight": "travel_time",
+  "speed_model": "maxspeed with highway-class imputation and fallback",
+  "speed_reference_kph": {
+    "motorway": 60,
+    "motorway_link": 40,
+    "trunk": 50,
+    "trunk_link": 35,
+    "primary": 40,
+    "primary_link": 30,
+    "secondary": 35,
+    "secondary_link": 30,
+    "tertiary": 30,
+    "tertiary_link": 25,
+    "unclassified": 25,
+    "residential": 25,
+    "living_street": 15
+  },
+  "fallback_speed_kph": 25,
+  "graph_travel_time_unit": "second",
+  "csv_travel_time_unit": "minute",
+  "distance_unit": "meter",
+  "versions": {
+    "osmnx": "2.2.0",
+    "networkx": "3.6.1"
+  },
+  "sha256": {
+    "export.geojson": "b1d220782fafaa8c47e46d6af7713b48919428edc22fde16ffdc5505c1a0943b",
+    "road_network_raw.graphml": "f97200ca53df082623ad1dfa73ffb36a9b6795750aa73fded2a085c4edbac2cf",
+    "travel_data.csv": "fd52420904f376baa26bc31ba0acbfbed29759e5b78de575010854503ecfe76a"
+  }
+}

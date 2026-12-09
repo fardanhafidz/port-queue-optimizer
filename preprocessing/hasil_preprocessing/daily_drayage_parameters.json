@@ -1,0 +1,59 @@
+{
+  "time_unit": "minute",
+  "benchmark": {
+    "loading": [
+      15
+    ],
+    "unloading": [
+      15
+    ],
+    "horizon": [
+      720
+    ],
+    "vehicles": [
+      35
+    ],
+    "restricted_widths": [
+      30,
+      60,
+      90,
+      120,
+      240
+    ],
+    "actual_coverage": [
+      0.25,
+      0.26,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "workbooks": [
+      "C1_100.xlsx",
+      "R1_100.xlsx",
+      "RC1_100.xlsx"
+    ],
+    "instances": 28,
+    "order_records": 2800,
+    "coverage_discrepancies": [
+      {
+        "workbook": "RC1_100.xlsx",
+        "sheet": "04",
+        "declared_coverage": 0.25,
+        "actual_coverage": 0.26
+      }
+    ],
+    "source": "https://zenodo.org/records/18071390",
+    "method_reference": "https://doi.org/10.1016/j.retrec.2020.100884"
+  },
+  "benchmark_inspired": {
+    "loading_min": 15,
+    "service_min": 15,
+    "time_window_width_min": 60,
+    "time_window_coverage": 0.75
+  },
+  "local_assumptions": {
+    "planning_horizon_min": 540,
+    "return_handling_min": 10,
+    "fleet_strategy": "workload lower bound, LPT feasibility, one spare"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "instance": "baseline_100",
+  "seed": 42,
+  "decoder": "insertion",
+  "polished": false,
+  "config": {
+    "population_size": 12,
+    "generations": 12,
+    "tournament_size": 3,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.1,
+    "elitism": 2,
+    "patience": 5
+  },
+  "best_fitness": [
+    0,
+    0,
+    17,
+    8576.022980998
+  ],
+  "unserved_orders": [],
+  "vehicles_used": [
+    "V001",
+    "V002",
+    "V003",
+    "V004",
+    "V005",
+    "V006",
+    "V007",
+    "V008",
+    "V009",
+    "V010",
+    "V011",
+    "V012",
+    "V013",
+    "V014",
+    "V015",
+    "V016",
+    "V017"
+  ],
+  "active_span_min": 8576.022980998,
+  "makespan_min": 526.997314253,
+  "validation": {
+    "n_orders": 100,
+    "unique_customers": 67,
+    "workload_min": 8532.672791874,
+    "trip_min": 51.666985552,
+    "trip_mean": 85.32672791874,
+    "trip_max": 114.006418046,
+    "fleet_lower_bound": 16,
+    "vehicles_available": 18,
+    "reference_vehicles_used": 17,
+    "reference_makespan_min": 526.997314253,
+    "reference_active_span_min": 8576.022980998001,
+    "restricted_orders": 75,
+    "feasible": true
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "fitness": [
+        0,
+        0,
+        17,
+        8576.022980998
+      ],
+      "generations_run": 6,
+      "unique_evaluations": 65
+    }
+  ]
+}

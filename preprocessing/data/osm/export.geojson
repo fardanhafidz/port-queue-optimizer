@@ -1,0 +1,5907 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-03T00:57:28Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/6435886",
+      "properties": {
+        "@id": "relation/6435886",
+        "alt_name": "Pelabuhan Teluk Lamong",
+        "landuse": "industrial",
+        "name": "Terminal Teluk Lamong",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6786281,
+          -7.1950096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/13624036",
+      "properties": {
+        "@id": "relation/13624036",
+        "addr:city": "Sidoarjo",
+        "addr:housenumber": "29",
+        "addr:street": "Jln. Beringin bendo",
+        "building": "industrial",
+        "name": "PT. MEDCO MOXPRIMA",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6905302,
+          -7.3523874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/93850847",
+      "properties": {
+        "@id": "way/93850847",
+        "area": "yes",
+        "industrial": "port",
+        "landuse": "industrial",
+        "man_made": "pier",
+        "name": "Terminal Petikemas Surabaya",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7069401,
+          -7.1989737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137827274",
+      "properties": {
+        "@id": "way/137827274",
+        "alt_name": "Salim Pacific Indonesia Lines",
+        "cargo": "container",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "SPIL",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7272306,
+          -7.2191476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137827275",
+      "properties": {
+        "@id": "way/137827275",
+        "cargo": "container",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Tanto",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7221478,
+          -7.2214096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137827276",
+      "properties": {
+        "@id": "way/137827276",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.722626,
+          -7.2272866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/137827277",
+      "properties": {
+        "@id": "way/137827277",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7228666,
+          -7.2253241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138096133",
+      "properties": {
+        "@id": "way/138096133",
+        "industrial": "distributor",
+        "landuse": "industrial",
+        "name": "Pertamina Integrated Terminal Surabaya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.731241,
+          -7.2117037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138096136",
+      "properties": {
+        "@id": "way/138096136",
+        "cargo": "container",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Royal G&G Logistics",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7232179,
+          -7.2234065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138096139",
+      "properties": {
+        "@id": "way/138096139",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Terminal Petikemas Surabaya",
+        "port": "cargo",
+        "short_name": "PTS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7197886,
+          -7.2144608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138096143",
+      "properties": {
+        "@id": "way/138096143",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7252747,
+          -7.2221329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138096145",
+      "properties": {
+        "@id": "way/138096145",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Jangkar Pacific",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7212112,
+          -7.2197608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138097183",
+      "properties": {
+        "@id": "way/138097183",
+        "landuse": "industrial",
+        "name": "Pembangkit Listrik Tenaga Uap Perak",
+        "power": "plant",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7229227,
+          -7.2080634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138291541",
+      "properties": {
+        "@id": "way/138291541",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7261007,
+          -7.2306681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138883177",
+      "properties": {
+        "@id": "way/138883177",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7016396,
+          -7.2242933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138885467",
+      "properties": {
+        "@id": "way/138885467",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6934743,
+          -7.2252965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/138885473",
+      "properties": {
+        "@id": "way/138885473",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6965537,
+          -7.2266608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/155884240",
+      "properties": {
+        "@id": "way/155884240",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7337218,
+          -7.248919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310037128",
+      "properties": {
+        "@id": "way/310037128",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7846715,
+          -7.3751119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310037130",
+      "properties": {
+        "@id": "way/310037130",
+        "building": "warehouse",
+        "name": "Gedung Empu Domestik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7834048,
+          -7.3742216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310037132",
+      "properties": {
+        "@id": "way/310037132",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7833026,
+          -7.3748689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310037135",
+      "properties": {
+        "@id": "way/310037135",
+        "building": "warehouse",
+        "name": "Gedung Maintenance",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7835896,
+          -7.3733417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/310037141",
+      "properties": {
+        "@id": "way/310037141",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7848148,
+          -7.3744443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/311609910",
+      "properties": {
+        "@id": "way/311609910",
+        "addr:city": "Surabaya",
+        "addr:country": "ID",
+        "addr:housenumber": "3",
+        "addr:postcode": "60292",
+        "addr:street": "Jalan Rungkut Industri I",
+        "building": "industrial",
+        "name": "PT MHE-Demag Indonesia",
+        "source": "www.mhe-demag.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.751294,
+          -7.327911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319645331",
+      "properties": {
+        "@id": "way/319645331",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7507384,
+          -7.2895631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319645335",
+      "properties": {
+        "@id": "way/319645335",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.751366,
+          -7.2900963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340978675",
+      "properties": {
+        "@id": "way/340978675",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6617058,
+          -7.164849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340978677",
+      "properties": {
+        "@id": "way/340978677",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6613731,
+          -7.1628867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/385538240",
+      "properties": {
+        "@id": "way/385538240",
+        "landuse": "industrial",
+        "name": "Kawasan Industri Rungkut (SIER)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7571334,
+          -7.3311222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/385538283",
+      "properties": {
+        "@id": "way/385538283",
+        "landuse": "industrial",
+        "name": "Kawasan Industri Berbek",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7585959,
+          -7.3436387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/386983808",
+      "properties": {
+        "@id": "way/386983808",
+        "landuse": "industrial",
+        "name": "PAL Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7400186,
+          -7.2018839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/415305036",
+      "properties": {
+        "@id": "way/415305036",
+        "industrial": "distributor",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6680291,
+          -7.2301217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/421834529",
+      "properties": {
+        "@id": "way/421834529",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7442525,
+          -7.2436237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/447611454",
+      "properties": {
+        "@id": "way/447611454",
+        "building": "industrial",
+        "man_made": "works",
+        "name": "Pabrik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7791083,
+          -7.2210378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/449150549",
+      "properties": {
+        "@id": "way/449150549",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7386139,
+          -7.2580291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/449150552",
+      "properties": {
+        "@id": "way/449150552",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.738247,
+          -7.2578063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/449628402",
+      "properties": {
+        "@id": "way/449628402",
+        "building": "industrial",
+        "man_made": "works",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7784492,
+          -7.22284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/449639997",
+      "properties": {
+        "@id": "way/449639997",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.738555,
+          -7.2579088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/449640194",
+      "properties": {
+        "@id": "way/449640194",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7383306,
+          -7.2577828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/450316615",
+      "properties": {
+        "@id": "way/450316615",
+        "access:roof": "no",
+        "addr:full": "Jalan Kedung Asem",
+        "building": "warehouse",
+        "building:condition": "good",
+        "building:floor": "cement",
+        "building:levels": "1",
+        "building:roof": "asbestos",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7755688,
+          -7.3201777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/450951217",
+      "properties": {
+        "@id": "way/450951217",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7349641,
+          -7.2318878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/450951270",
+      "properties": {
+        "@id": "way/450951270",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7352272,
+          -7.2320455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/450951277",
+      "properties": {
+        "@id": "way/450951277",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7352064,
+          -7.232204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/450951319",
+      "properties": {
+        "@id": "way/450951319",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7351812,
+          -7.232412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451534704",
+      "properties": {
+        "@id": "way/451534704",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6732436,
+          -7.3469596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451534706",
+      "properties": {
+        "@id": "way/451534706",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6748379,
+          -7.3469108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451534710",
+      "properties": {
+        "@id": "way/451534710",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6748942,
+          -7.3470317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451534712",
+      "properties": {
+        "@id": "way/451534712",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.674807,
+          -7.3470398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451534715",
+      "properties": {
+        "@id": "way/451534715",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6749894,
+          -7.3469001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/451828738",
+      "properties": {
+        "@id": "way/451828738",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Lahan Kontainer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7370462,
+          -7.2193652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/452165575",
+      "properties": {
+        "@id": "way/452165575",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7375082,
+          -7.2250632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/452165576",
+      "properties": {
+        "@id": "way/452165576",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7370138,
+          -7.2244916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/452165639",
+      "properties": {
+        "@id": "way/452165639",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7373833,
+          -7.2247061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/452165690",
+      "properties": {
+        "@id": "way/452165690",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7369148,
+          -7.2251529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/453887111",
+      "properties": {
+        "@id": "way/453887111",
+        "addr:city": "Surabaya",
+        "addr:district": "Gayungan",
+        "addr:housenumber": "9",
+        "addr:postcode": "60231",
+        "addr:province": "Jawa Timur",
+        "addr:street": "Ketintang Baru",
+        "addr:subdistrict": "Ketintang",
+        "building": "warehouse",
+        "building:levels": "1",
+        "name": "Gudang Ketintang UPT Surabaya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7270152,
+          -7.3192672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111786",
+      "properties": {
+        "@id": "way/457111786",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6815654,
+          -7.3468406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111787",
+      "properties": {
+        "@id": "way/457111787",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6829172,
+          -7.3462819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111791",
+      "properties": {
+        "@id": "way/457111791",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6814118,
+          -7.3469576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111792",
+      "properties": {
+        "@id": "way/457111792",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6815494,
+          -7.3469842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111793",
+      "properties": {
+        "@id": "way/457111793",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6815882,
+          -7.3467042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457111794",
+      "properties": {
+        "@id": "way/457111794",
+        "building": "warehouse",
+        "man_made": "gasometer",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6814307,
+          -7.3468212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457146203",
+      "properties": {
+        "@id": "way/457146203",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7011512,
+          -7.2533224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/459487992",
+      "properties": {
+        "@id": "way/459487992",
+        "landuse": "industrial",
+        "name": "Unit Pompa PT. Petrokimia Gresik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7089216,
+          -7.3071983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/464056594",
+      "properties": {
+        "@id": "way/464056594",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6672047,
+          -7.2287143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/485759071",
+      "properties": {
+        "@id": "way/485759071",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7856915,
+          -7.3752937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250103",
+      "properties": {
+        "@id": "way/493250103",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6617516,
+          -7.1638813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250104",
+      "properties": {
+        "@id": "way/493250104",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6608206,
+          -7.1643178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250105",
+      "properties": {
+        "@id": "way/493250105",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6600719,
+          -7.1647674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250115",
+      "properties": {
+        "@id": "way/493250115",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6619465,
+          -7.1652861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250116",
+      "properties": {
+        "@id": "way/493250116",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6620752,
+          -7.1656427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250117",
+      "properties": {
+        "@id": "way/493250117",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6622307,
+          -7.1659674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250118",
+      "properties": {
+        "@id": "way/493250118",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6614436,
+          -7.1652267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250119",
+      "properties": {
+        "@id": "way/493250119",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6618035,
+          -7.1659882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/493250120",
+      "properties": {
+        "@id": "way/493250120",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6620914,
+          -7.1664101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/497466447",
+      "properties": {
+        "@id": "way/497466447",
+        "addr:housenumber": "8",
+        "addr:street": "Jalan Tanjungsari",
+        "landuse": "industrial",
+        "name": "Gudang, Cipta Karya Kementerian PUPR",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6947382,
+          -7.2600024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/507731477",
+      "properties": {
+        "@id": "way/507731477",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7308931,
+          -7.3668217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/508054431",
+      "properties": {
+        "@id": "way/508054431",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7299584,
+          -7.3669358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/508054432",
+      "properties": {
+        "@id": "way/508054432",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7300037,
+          -7.3665019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/508054434",
+      "properties": {
+        "@id": "way/508054434",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7299886,
+          -7.3666466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/508055971",
+      "properties": {
+        "@id": "way/508055971",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7314002,
+          -7.3668414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/571195316",
+      "properties": {
+        "@id": "way/571195316",
+        "landuse": "industrial",
+        "name": "PT JAGO RENTAL",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6513174,
+          -7.3721376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960774",
+      "properties": {
+        "@id": "way/572960774",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6285991,
+          -7.3791136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960775",
+      "properties": {
+        "@id": "way/572960775",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6272589,
+          -7.3799449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960776",
+      "properties": {
+        "@id": "way/572960776",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6251685,
+          -7.3783296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960777",
+      "properties": {
+        "@id": "way/572960777",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6282748,
+          -7.3797389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960778",
+      "properties": {
+        "@id": "way/572960778",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6282182,
+          -7.3799845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960779",
+      "properties": {
+        "@id": "way/572960779",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6281899,
+          -7.3802355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960780",
+      "properties": {
+        "@id": "way/572960780",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6258274,
+          -7.3808854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960781",
+      "properties": {
+        "@id": "way/572960781",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6203937,
+          -7.3845553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/572960782",
+      "properties": {
+        "@id": "way/572960782",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6208281,
+          -7.3853055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618295278",
+      "properties": {
+        "@id": "way/618295278",
+        "landuse": "industrial",
+        "name": "Nyata Corp",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7723613,
+          -7.3107849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618295280",
+      "properties": {
+        "@id": "way/618295280",
+        "landuse": "industrial",
+        "name": "Nisso Bahari",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7729202,
+          -7.3120618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618295281",
+      "properties": {
+        "@id": "way/618295281",
+        "landuse": "industrial",
+        "name": "Samator Gas Industri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7743082,
+          -7.3107596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202529",
+      "properties": {
+        "@id": "way/619202529",
+        "landuse": "industrial",
+        "name": "HM Sampoerna",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7718687,
+          -7.3157319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202532",
+      "properties": {
+        "@id": "way/619202532",
+        "landuse": "industrial",
+        "name": "Asia Pramulia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7743216,
+          -7.31958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202533",
+      "properties": {
+        "@id": "way/619202533",
+        "landuse": "industrial",
+        "name": "Lotus Indah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7730744,
+          -7.319169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202534",
+      "properties": {
+        "@id": "way/619202534",
+        "landuse": "industrial",
+        "name": "Rodamas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.771119,
+          -7.3197038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202535",
+      "properties": {
+        "@id": "way/619202535",
+        "landuse": "industrial",
+        "name": "Kedawung Subur",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7710007,
+          -7.3178441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202536",
+      "properties": {
+        "@id": "way/619202536",
+        "alt_name": "Magi Glass",
+        "landuse": "industrial",
+        "name": "Multi Arthamas Glass Industry",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7730462,
+          -7.3138299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202537",
+      "properties": {
+        "@id": "way/619202537",
+        "landuse": "industrial",
+        "name": "Ronadamar Sejahtera",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7715639,
+          -7.313106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619202538",
+      "properties": {
+        "@id": "way/619202538",
+        "landuse": "industrial",
+        "name": "Jadi Abadi Corak Biskuit",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7704029,
+          -7.3137446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619272036",
+      "properties": {
+        "@id": "way/619272036",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Tiga Permata Logistik",
+        "short_name": "3PL",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7275278,
+          -7.3760105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/619272039",
+      "properties": {
+        "@id": "way/619272039",
+        "landuse": "industrial",
+        "name": "Maspion I",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7233985,
+          -7.3755869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631170551",
+      "properties": {
+        "@id": "way/631170551",
+        "building": "industrial",
+        "name": "CV. SURYA UTAMA KOMPOR",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.690132,
+          -7.3499341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631171866",
+      "properties": {
+        "@id": "way/631171866",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6905188,
+          -7.34814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635443063",
+      "properties": {
+        "@id": "way/635443063",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6595833,
+          -7.3619694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640066047",
+      "properties": {
+        "@id": "way/640066047",
+        "alt_name": "KIG",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Kawasan Industri Gresik",
+        "name:en": "Gresik Industrial Estate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6248648,
+          -7.1478082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640066048",
+      "properties": {
+        "@id": "way/640066048",
+        "alt_name": "PT Petrokimia Gresik",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Petrokimia Gresik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6475966,
+          -7.1462948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640068102",
+      "properties": {
+        "@id": "way/640068102",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.633688,
+          -7.1507017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640714049",
+      "properties": {
+        "@id": "way/640714049",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan Romokalisari Industri Sentosa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6330362,
+          -7.1987985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640714052",
+      "properties": {
+        "@id": "way/640714052",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan Bumi Maspion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6395741,
+          -7.2019757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042410",
+      "properties": {
+        "@id": "way/642042410",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6708469,
+          -7.34857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042411",
+      "properties": {
+        "@id": "way/642042411",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6464489,
+          -7.3557119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042412",
+      "properties": {
+        "@id": "way/642042412",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.641395,
+          -7.3583372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042413",
+      "properties": {
+        "@id": "way/642042413",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6289985,
+          -7.360145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042414",
+      "properties": {
+        "@id": "way/642042414",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6037295,
+          -7.3627262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042415",
+      "properties": {
+        "@id": "way/642042415",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6168253,
+          -7.3594811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642042416",
+      "properties": {
+        "@id": "way/642042416",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6277588,
+          -7.3527508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642498118",
+      "properties": {
+        "@id": "way/642498118",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6848083,
+          -7.3726882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642498119",
+      "properties": {
+        "@id": "way/642498119",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6863532,
+          -7.3727892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642499140",
+      "properties": {
+        "@id": "way/642499140",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6832191,
+          -7.3723114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/642499147",
+      "properties": {
+        "@id": "way/642499147",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6849097,
+          -7.3710987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812616",
+      "properties": {
+        "@id": "way/654812616",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.676329,
+          -7.388833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812617",
+      "properties": {
+        "@id": "way/654812617",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6795283,
+          -7.3814596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812622",
+      "properties": {
+        "@id": "way/654812622",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6577384,
+          -7.3693218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812623",
+      "properties": {
+        "@id": "way/654812623",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6651249,
+          -7.3700587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812624",
+      "properties": {
+        "@id": "way/654812624",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6675871,
+          -7.3653797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812627",
+      "properties": {
+        "@id": "way/654812627",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6717767,
+          -7.3633899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812628",
+      "properties": {
+        "@id": "way/654812628",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6765161,
+          -7.3618045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812629",
+      "properties": {
+        "@id": "way/654812629",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6835409,
+          -7.3638687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812630",
+      "properties": {
+        "@id": "way/654812630",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6798663,
+          -7.3748135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/654812634",
+      "properties": {
+        "@id": "way/654812634",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6717445,
+          -7.397568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669424098",
+      "properties": {
+        "@id": "way/669424098",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan 88",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7663938,
+          -7.3729522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873101",
+      "properties": {
+        "@id": "way/669873101",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.723892,
+          -7.2255587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873103",
+      "properties": {
+        "@id": "way/669873103",
+        "alt_name": "Salim Pacific Indonesia Lines",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "SPIL",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7242019,
+          -7.2216361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873104",
+      "properties": {
+        "@id": "way/669873104",
+        "landuse": "industrial",
+        "name": "Fajar Mulia Transindo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7242294,
+          -7.2228044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873105",
+      "properties": {
+        "@id": "way/669873105",
+        "alt_name": "Salim Pacific Indonesia Lines",
+        "cargo": "container",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "SPIL",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7232038,
+          -7.2220364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873106",
+      "properties": {
+        "@id": "way/669873106",
+        "landuse": "industrial",
+        "name": "Global Interinti Industry",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7228296,
+          -7.2184574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873107",
+      "properties": {
+        "@id": "way/669873107",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.727312,
+          -7.2182395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873108",
+      "properties": {
+        "@id": "way/669873108",
+        "depot": "truck",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Transit Truk Pelindo III",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7260298,
+          -7.2180559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873109",
+      "properties": {
+        "@id": "way/669873109",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Meratus",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7242482,
+          -7.2196884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873113",
+      "properties": {
+        "@id": "way/669873113",
+        "alt_name": "Salim Pacific Indonesia Lines",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "SPIL",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7327983,
+          -7.2100254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873114",
+      "properties": {
+        "@id": "way/669873114",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7244969,
+          -7.2112787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873118",
+      "properties": {
+        "@id": "way/669873118",
+        "landuse": "industrial",
+        "name": "Terminal Kalimas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7362144,
+          -7.2095917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873119",
+      "properties": {
+        "@id": "way/669873119",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7277014,
+          -7.2130131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873120",
+      "properties": {
+        "@id": "way/669873120",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Meratus",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7266145,
+          -7.2117218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873121",
+      "properties": {
+        "@id": "way/669873121",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "BJTI Port",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7290063,
+          -7.2119369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873123",
+      "properties": {
+        "@id": "way/669873123",
+        "alt_name": "Salim Pacific Indonesia Lines",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "SPIL",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7326145,
+          -7.2104765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873127",
+      "properties": {
+        "@id": "way/669873127",
+        "landuse": "industrial",
+        "name": "Dok dan Perkapalan Surabaya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7318555,
+          -7.2018135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873128",
+      "properties": {
+        "@id": "way/669873128",
+        "landuse": "industrial",
+        "name": "Pelabuhan Penyeberangan Ujung-Kamal",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7345361,
+          -7.1984511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873129",
+      "properties": {
+        "@id": "way/669873129",
+        "landuse": "industrial",
+        "name": "Terminal Jamrud",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.729064,
+          -7.1979908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873130",
+      "properties": {
+        "@id": "way/669873130",
+        "landuse": "industrial",
+        "name": "BJTI Port",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7329754,
+          -7.208381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873131",
+      "properties": {
+        "@id": "way/669873131",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Terminal Mirah",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7319246,
+          -7.206469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873133",
+      "properties": {
+        "@id": "way/669873133",
+        "landuse": "industrial",
+        "name": "AKR",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.72926,
+          -7.209292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873134",
+      "properties": {
+        "@id": "way/669873134",
+        "landuse": "industrial",
+        "name": "Pertamina",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7306096,
+          -7.2091029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873135",
+      "properties": {
+        "@id": "way/669873135",
+        "landuse": "industrial",
+        "name": "Pelindo Marine Service",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7260203,
+          -7.2097486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873136",
+      "properties": {
+        "@id": "way/669873136",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Terminal Berlian",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7268056,
+          -7.206415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873137",
+      "properties": {
+        "@id": "way/669873137",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Terminal Nilam",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7213802,
+          -7.2052057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873138",
+      "properties": {
+        "@id": "way/669873138",
+        "landuse": "industrial",
+        "name": "Bimoli",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.725421,
+          -7.2192591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873139",
+      "properties": {
+        "@id": "way/669873139",
+        "landuse": "industrial",
+        "name": "Salim Ivomas Pratama",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.724413,
+          -7.2171441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/669873140",
+      "properties": {
+        "@id": "way/669873140",
+        "cargo": "container",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Masaji Tatanan Container",
+        "port": "cargo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7219821,
+          -7.2190634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520415",
+      "properties": {
+        "@id": "way/670520415",
+        "alt_name": "Integra Indocabinet",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Integra Group Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7571279,
+          -7.3939584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520419",
+      "properties": {
+        "@id": "way/670520419",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7372769,
+          -7.3874724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520427",
+      "properties": {
+        "@id": "way/670520427",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7203931,
+          -7.3940298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520429",
+      "properties": {
+        "@id": "way/670520429",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7293678,
+          -7.3938043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520430",
+      "properties": {
+        "@id": "way/670520430",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7291814,
+          -7.3908053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/670520432",
+      "properties": {
+        "@id": "way/670520432",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Ritzgate Industrial Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7180395,
+          -7.3805131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/672373748",
+      "properties": {
+        "@id": "way/672373748",
+        "landuse": "industrial",
+        "name": "Kawasan Industri Kepatihan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6015403,
+          -7.2462973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/672373772",
+      "properties": {
+        "@id": "way/672373772",
+        "landuse": "industrial",
+        "name": "Tjakrindo Mas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.599062,
+          -7.2364084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/672377486",
+      "properties": {
+        "@id": "way/672377486",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6161611,
+          -7.2279921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/672377487",
+      "properties": {
+        "@id": "way/672377487",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6162777,
+          -7.2257516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/672380982",
+      "properties": {
+        "@id": "way/672380982",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6539025,
+          -7.2045211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/673002245",
+      "properties": {
+        "@id": "way/673002245",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7669388,
+          -7.3410845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/673002246",
+      "properties": {
+        "@id": "way/673002246",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7637107,
+          -7.3414654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/681470060",
+      "properties": {
+        "@id": "way/681470060",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.76933,
+          -7.3570544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/695642328",
+      "properties": {
+        "@id": "way/695642328",
+        "alt_name": "KIG",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Kawasan Industri Gresik",
+        "name:en": "Gresik Industrial Estate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6278555,
+          -7.1572755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/695642331",
+      "properties": {
+        "@id": "way/695642331",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6474108,
+          -7.1481116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/696184898",
+      "properties": {
+        "@id": "way/696184898",
+        "industrial": "bakery",
+        "landuse": "industrial",
+        "name": "Wilmar Nabati Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6690245,
+          -7.1777484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941365",
+      "properties": {
+        "@id": "way/701941365",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.699083,
+          -7.3559296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941366",
+      "properties": {
+        "@id": "way/701941366",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.706463,
+          -7.3528904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941367",
+      "properties": {
+        "@id": "way/701941367",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7054974,
+          -7.3505096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941368",
+      "properties": {
+        "@id": "way/701941368",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7064053,
+          -7.3540196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941369",
+      "properties": {
+        "@id": "way/701941369",
+        "landuse": "industrial",
+        "name": "Kumala Geni",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7054304,
+          -7.3515816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941370",
+      "properties": {
+        "@id": "way/701941370",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7038443,
+          -7.3515772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941371",
+      "properties": {
+        "@id": "way/701941371",
+        "landuse": "industrial",
+        "name": "Coronet Crown",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.707033,
+          -7.3518849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941372",
+      "properties": {
+        "@id": "way/701941372",
+        "landuse": "industrial",
+        "name": "Koilindo Indah Sejahtera",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7043776,
+          -7.3568381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701941374",
+      "properties": {
+        "@id": "way/701941374",
+        "landuse": "industrial",
+        "name": "Jatim Taman Steel Manufacturing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7023083,
+          -7.3531192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701947624",
+      "properties": {
+        "@id": "way/701947624",
+        "landuse": "industrial",
+        "name": "Surya Tubalindo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7155168,
+          -7.3522851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701947625",
+      "properties": {
+        "@id": "way/701947625",
+        "landuse": "industrial",
+        "name": "Langgeng Makmur Industri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7162262,
+          -7.352513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701947628",
+      "properties": {
+        "@id": "way/701947628",
+        "landuse": "industrial",
+        "name": "Alim Group",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7151856,
+          -7.3542584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701947629",
+      "properties": {
+        "@id": "way/701947629",
+        "landuse": "industrial",
+        "name": "Gudang Garam",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7245612,
+          -7.3559708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199454",
+      "properties": {
+        "@id": "way/703199454",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6836522,
+          -7.2435327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199455",
+      "properties": {
+        "@id": "way/703199455",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.685126,
+          -7.2473576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199456",
+      "properties": {
+        "@id": "way/703199456",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6849933,
+          -7.2542284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199457",
+      "properties": {
+        "@id": "way/703199457",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6975369,
+          -7.2468702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199458",
+      "properties": {
+        "@id": "way/703199458",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6935345,
+          -7.2442938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199459",
+      "properties": {
+        "@id": "way/703199459",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6922621,
+          -7.2438784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199460",
+      "properties": {
+        "@id": "way/703199460",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.688648,
+          -7.2431642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199461",
+      "properties": {
+        "@id": "way/703199461",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6909089,
+          -7.2436465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199462",
+      "properties": {
+        "@id": "way/703199462",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6727504,
+          -7.2476064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199463",
+      "properties": {
+        "@id": "way/703199463",
+        "landuse": "industrial",
+        "name": "Dwipa Kharisma Mitra",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6873758,
+          -7.2430844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199464",
+      "properties": {
+        "@id": "way/703199464",
+        "landuse": "industrial",
+        "name": "Stasiun Penerima Gas Tandes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6866794,
+          -7.2423181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199465",
+      "properties": {
+        "@id": "way/703199465",
+        "landuse": "industrial",
+        "name": "Mentari Lines",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6860461,
+          -7.2426474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199466",
+      "properties": {
+        "@id": "way/703199466",
+        "landuse": "industrial",
+        "name": "Suryaraya Nusatama",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6853537,
+          -7.2429455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199467",
+      "properties": {
+        "@id": "way/703199467",
+        "landuse": "industrial",
+        "name": "Japfa Comfeed",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6836985,
+          -7.2422356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199468",
+      "properties": {
+        "@id": "way/703199468",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Margomulyo Permai",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6898079,
+          -7.2505644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199469",
+      "properties": {
+        "@id": "way/703199469",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Emas Global Internasional",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7030658,
+          -7.2337356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199470",
+      "properties": {
+        "@id": "way/703199470",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Indra Jaya Swastika",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7007598,
+          -7.2331436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199471",
+      "properties": {
+        "@id": "way/703199471",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Panadia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6968889,
+          -7.2323651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199472",
+      "properties": {
+        "@id": "way/703199472",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6859307,
+          -7.2323283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199473",
+      "properties": {
+        "@id": "way/703199473",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6983105,
+          -7.2315748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199474",
+      "properties": {
+        "@id": "way/703199474",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Angtropolis 46",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6861319,
+          -7.233681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/703199475",
+      "properties": {
+        "@id": "way/703199475",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Suri Mulia Permai",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.693641,
+          -7.238464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705289648",
+      "properties": {
+        "@id": "way/705289648",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Akses Kebomas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6196024,
+          -7.1773684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296565",
+      "properties": {
+        "@id": "way/705296565",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6500047,
+          -7.2048254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296566",
+      "properties": {
+        "@id": "way/705296566",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6492286,
+          -7.1971541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296567",
+      "properties": {
+        "@id": "way/705296567",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6499623,
+          -7.1972418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296568",
+      "properties": {
+        "@id": "way/705296568",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pusat Pergudangan Romokalisari",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6541867,
+          -7.1981997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296569",
+      "properties": {
+        "@id": "way/705296569",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6547893,
+          -7.1903841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296570",
+      "properties": {
+        "@id": "way/705296570",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6478058,
+          -7.1936094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296571",
+      "properties": {
+        "@id": "way/705296571",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6627752,
+          -7.1885453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296572",
+      "properties": {
+        "@id": "way/705296572",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6633868,
+          -7.1904532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296573",
+      "properties": {
+        "@id": "way/705296573",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6571614,
+          -7.1916189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296574",
+      "properties": {
+        "@id": "way/705296574",
+        "industrial": "sawmill",
+        "landuse": "industrial",
+        "name": "Tulus Tri Tunggal",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6509789,
+          -7.1931809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296575",
+      "properties": {
+        "@id": "way/705296575",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Nippon Paint",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6443994,
+          -7.1927472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296576",
+      "properties": {
+        "@id": "way/705296576",
+        "landuse": "industrial",
+        "name": "Barata Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6504424,
+          -7.1911997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296577",
+      "properties": {
+        "@id": "way/705296577",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6571694,
+          -7.1896537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296578",
+      "properties": {
+        "@id": "way/705296578",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6582504,
+          -7.1874023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296579",
+      "properties": {
+        "@id": "way/705296579",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Iglas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6550075,
+          -7.188311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296580",
+      "properties": {
+        "@id": "way/705296580",
+        "industrial": "sawmill",
+        "landuse": "industrial",
+        "name": "Dharma Satya Nusantara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6613657,
+          -7.1910626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296581",
+      "properties": {
+        "@id": "way/705296581",
+        "landuse": "industrial",
+        "name": "Surabaya Panel Lestari",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6588096,
+          -7.1855396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296582",
+      "properties": {
+        "@id": "way/705296582",
+        "industrial": "sawmill",
+        "landuse": "industrial",
+        "name": "Perum Perhutani",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6627501,
+          -7.1829888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296583",
+      "properties": {
+        "@id": "way/705296583",
+        "industrial": "sawmill",
+        "landuse": "industrial",
+        "name": "Sumber Mas Indah Plywood",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6640131,
+          -7.1855612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296585",
+      "properties": {
+        "@id": "way/705296585",
+        "landuse": "industrial",
+        "name": "Semen Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6610117,
+          -7.1732475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296586",
+      "properties": {
+        "@id": "way/705296586",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Eternit Gresik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6602553,
+          -7.1749028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296587",
+      "properties": {
+        "@id": "way/705296587",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Terminal Curah Kering dan Log",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6601328,
+          -7.1506339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296588",
+      "properties": {
+        "@id": "way/705296588",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Pelabuhan Barang Gresik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6618711,
+          -7.1559169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296589",
+      "properties": {
+        "@id": "way/705296589",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Depot BBM Gresik",
+        "operator": "Delta Artha Bahari Nusantara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6601842,
+          -7.1705464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296590",
+      "properties": {
+        "@id": "way/705296590",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Pertamina Hulu Energi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6646534,
+          -7.1711345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296591",
+      "properties": {
+        "@id": "way/705296591",
+        "industrial": "shipyard",
+        "landuse": "industrial",
+        "name": "Indonesia Marina Shipyard",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.666914,
+          -7.1722355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296593",
+      "properties": {
+        "@id": "way/705296593",
+        "industrial": "port",
+        "landuse": "industrial",
+        "name": "Pelabuhan Semen Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6671804,
+          -7.1688416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296594",
+      "properties": {
+        "@id": "way/705296594",
+        "landuse": "industrial",
+        "name": "Swadaya Graha",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6626223,
+          -7.1694521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296595",
+      "properties": {
+        "@id": "way/705296595",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Pertamina",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6613329,
+          -7.1604074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296596",
+      "properties": {
+        "@id": "way/705296596",
+        "industrial": "oil",
+        "landuse": "industrial",
+        "name": "Media Karya Sentosa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6652818,
+          -7.1667918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705296597",
+      "properties": {
+        "@id": "way/705296597",
+        "addr:city": "Gresik",
+        "addr:postcode": "61112",
+        "addr:street": "Jalan Kopral KKO. Harun Thohir",
+        "alt_name": "Unit Pembangkitan Gresik",
+        "landuse": "industrial",
+        "name": "PLTGU Gresik",
+        "operator": "PT Pembangkitan Jawa Bali",
+        "plant:method": "combustion",
+        "plant:output:electricity": "1924 MW",
+        "plant:source": "gas",
+        "power": "plant",
+        "source": "http://www.ptpjb.com/id/profil-menu/pjb-way/115-profil/365-unit-pembangkitan-gresik.html",
+        "wikidata": "Q17778487",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6641738,
+          -7.1645136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/738986114",
+      "properties": {
+        "@id": "way/738986114",
+        "building": "industrial",
+        "cooling:method": "mechanical_draft",
+        "height": "5",
+        "man_made": "cooling",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6603573,
+          -7.1634303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/750328247",
+      "properties": {
+        "@id": "way/750328247",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7643612,
+          -7.3088654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/750328248",
+      "properties": {
+        "@id": "way/750328248",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7623978,
+          -7.3201554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/824064084",
+      "properties": {
+        "@id": "way/824064084",
+        "landuse": "industrial",
+        "layer": "1",
+        "name": "Pool Bus Damri Jagir",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7563777,
+          -7.3072913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/839531922",
+      "properties": {
+        "@id": "way/839531922",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Wings Surya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7874825,
+          -7.3095813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/839531923",
+      "properties": {
+        "@id": "way/839531923",
+        "building": "industrial",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7872596,
+          -7.3098129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/839531924",
+      "properties": {
+        "@id": "way/839531924",
+        "building": "industrial",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7878776,
+          -7.3095025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/839531925",
+      "properties": {
+        "@id": "way/839531925",
+        "building": "industrial",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7878803,
+          -7.3097269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907625247",
+      "properties": {
+        "@id": "way/907625247",
+        "building": "industrial",
+        "cooling:method": "mechanical_draft",
+        "industrial": "cooling",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6625259,
+          -7.162306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1017414596",
+      "properties": {
+        "@id": "way/1017414596",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6910383,
+          -7.3525014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1017414599",
+      "properties": {
+        "@id": "way/1017414599",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6911151,
+          -7.3520836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1038261805",
+      "properties": {
+        "@id": "way/1038261805",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7303903,
+          -7.3665692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1038261806",
+      "properties": {
+        "@id": "way/1038261806",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7303515,
+          -7.366942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1038261808",
+      "properties": {
+        "@id": "way/1038261808",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7303709,
+          -7.3667556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293043",
+      "properties": {
+        "@id": "way/1097293043",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5608084,
+          -7.2450396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293044",
+      "properties": {
+        "@id": "way/1097293044",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.566575,
+          -7.2530857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293046",
+      "properties": {
+        "@id": "way/1097293046",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5709664,
+          -7.2503495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293047",
+      "properties": {
+        "@id": "way/1097293047",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5719705,
+          -7.2494785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293048",
+      "properties": {
+        "@id": "way/1097293048",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5748332,
+          -7.2475629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293049",
+      "properties": {
+        "@id": "way/1097293049",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5780008,
+          -7.2487224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293050",
+      "properties": {
+        "@id": "way/1097293050",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5791023,
+          -7.2476957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293051",
+      "properties": {
+        "@id": "way/1097293051",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.581381,
+          -7.2451808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1097293052",
+      "properties": {
+        "@id": "way/1097293052",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5861828,
+          -7.2469469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1103836786",
+      "properties": {
+        "@id": "way/1103836786",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Hanil Jaya Steel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7439616,
+          -7.3461488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1168461698",
+      "properties": {
+        "@id": "way/1168461698",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5535705,
+          -7.389569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1190031477",
+      "properties": {
+        "@id": "way/1190031477",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pelataran Kargo Juanda",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7841082,
+          -7.3746214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1190031478",
+      "properties": {
+        "@id": "way/1190031478",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "DPPU Pertamina Juanda",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7802613,
+          -7.374203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287315061",
+      "properties": {
+        "@id": "way/1287315061",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7299735,
+          -7.3667912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1325601708",
+      "properties": {
+        "@id": "way/1325601708",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7385642,
+          -7.2577628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1325601709",
+      "properties": {
+        "@id": "way/1325601709",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.738907,
+          -7.2578315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1373241365",
+      "properties": {
+        "@id": "way/1373241365",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7585455,
+          -7.2640085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1377207142",
+      "properties": {
+        "@id": "way/1377207142",
+        "addr:city": "Surabaya",
+        "addr:housenumber": "1",
+        "addr:province": "Jawa Timur",
+        "addr:street": "Jalan Kalisari I",
+        "description": "Perusahaan yang dimaksud berdiri dan memulai kegiatannya sejak 1952 namun oleh beberapa referensi arsitektur merupakan pabrik cokelat bekas pabrik roti era Belanda. Nasionalisasi membuat pabrik ini beralih tampilan menjadi jengki.",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "PT Multi Aneka Pangan Nusantara (Pabrik Cokelat Tjendrawasih)",
+        "product": "chocolate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.747537,
+          -7.2508045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378767837",
+      "properties": {
+        "@id": "way/1378767837",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7363057,
+          -7.2248658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378767839",
+      "properties": {
+        "@id": "way/1378767839",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7376176,
+          -7.2243206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1378767840",
+      "properties": {
+        "@id": "way/1378767840",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.737296,
+          -7.2249405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1381406633",
+      "properties": {
+        "@id": "way/1381406633",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6516841,
+          -7.1877373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1381564788",
+      "properties": {
+        "@id": "way/1381564788",
+        "industrial": "cement",
+        "landuse": "industrial",
+        "name": "Semen Gresik",
+        "wikidata": "Q56388553",
+        "wikipedia": "id:Semen Gresik",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6454805,
+          -7.1719821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1381564790",
+      "properties": {
+        "@id": "way/1381564790",
+        "landuse": "industrial",
+        "operator": "Semen Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6560069,
+          -7.174027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1384654574",
+      "properties": {
+        "@id": "way/1384654574",
+        "building": "warehouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.738871,
+          -7.2579856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398471",
+      "properties": {
+        "@id": "way/1412398471",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7312366,
+          -7.365099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398472",
+      "properties": {
+        "@id": "way/1412398472",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.73343,
+          -7.3653337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398473",
+      "properties": {
+        "@id": "way/1412398473",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7331256,
+          -7.3656237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398474",
+      "properties": {
+        "@id": "way/1412398474",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7337829,
+          -7.3662848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398475",
+      "properties": {
+        "@id": "way/1412398475",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7330119,
+          -7.3667256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398476",
+      "properties": {
+        "@id": "way/1412398476",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7321519,
+          -7.366298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398477",
+      "properties": {
+        "@id": "way/1412398477",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7323488,
+          -7.3675355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398478",
+      "properties": {
+        "@id": "way/1412398478",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.732172,
+          -7.367406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398479",
+      "properties": {
+        "@id": "way/1412398479",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7317462,
+          -7.3675004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398480",
+      "properties": {
+        "@id": "way/1412398480",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7322673,
+          -7.3669199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398481",
+      "properties": {
+        "@id": "way/1412398481",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7318079,
+          -7.3670063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398482",
+      "properties": {
+        "@id": "way/1412398482",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7302448,
+          -7.3659822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398483",
+      "properties": {
+        "@id": "way/1412398483",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.730737,
+          -7.3657667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398484",
+      "properties": {
+        "@id": "way/1412398484",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7311957,
+          -7.3660912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412398485",
+      "properties": {
+        "@id": "way/1412398485",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7306726,
+          -7.3662968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1449284457",
+      "properties": {
+        "@id": "way/1449284457",
+        "industrial": "concrete_plant",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.805123,
+          -7.2549328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1453236456",
+      "properties": {
+        "@id": "way/1453236456",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7597429,
+          -7.3806433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454104871",
+      "properties": {
+        "@id": "way/1454104871",
+        "landuse": "industrial",
+        "name": "PT Jadi Mas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6021679,
+          -7.3521999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454104878",
+      "properties": {
+        "@id": "way/1454104878",
+        "landuse": "industrial",
+        "name": "Area Industri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6075416,
+          -7.3501419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1472130761",
+      "properties": {
+        "@id": "way/1472130761",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "sier",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7591146,
+          -7.329558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1473357513",
+      "properties": {
+        "@id": "way/1473357513",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7550237,
+          -7.3309557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1496455961",
+      "properties": {
+        "@id": "way/1496455961",
+        "addr:housenumber": "2",
+        "addr:postcode": "60274",
+        "addr:street": "Jalan Jagalan IV",
+        "contact:instagram": "yamalon.official",
+        "email": "marketing@sejatijaya.co.id",
+        "industrial": "manufacturing",
+        "landuse": "industrial",
+        "mobile": "+6281321888842",
+        "name": "PT Sejati Jaya Manunggal Prima",
+        "phone": "+6231 5322515",
+        "website": "https://www.sejatijaya.co.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.743308,
+          -7.2494362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1496540309",
+      "properties": {
+        "@id": "way/1496540309",
+        "industrial": "textile",
+        "landuse": "industrial",
+        "name": "PT Sejati Mandiri Multi Rajut",
+        "website": "https://www.sjmp.co.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.666605,
+          -7.3637715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1502728173",
+      "properties": {
+        "@id": "way/1502728173",
+        "building": "industrial",
+        "name": "Asabaraka Total Media",
+        "website": "https://totalmedia.id/",
+        "whatsapp": "https://wa.me/6281358185555",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7082645,
+          -7.3741116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1528971287",
+      "properties": {
+        "@id": "way/1528971287",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Legundi Business Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5740799,
+          -7.3600834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1557866657",
+      "properties": {
+        "@id": "way/1557866657",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7334164,
+          -7.2487843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1557866658",
+      "properties": {
+        "@id": "way/1557866658",
+        "building": "warehouse",
+        "building:levels": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.733052,
+          -7.2486137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1561935058",
+      "properties": {
+        "@id": "way/1561935058",
+        "addr:city": "Kota Surabaya",
+        "addr:district": "Tandes",
+        "addr:housename": "APM LOGISTICS SURABAYA",
+        "addr:housenumber": "No.24 Blok B-12",
+        "addr:postcode": "60185",
+        "addr:province": "Jawa Timur",
+        "addr:street": "Pergudangan Best Jaya, Jl. Raya Manukan Wetan",
+        "addr:subdistrict": "Manukan Wetan",
+        "building": "warehouse",
+        "name": "APM LOGISTICS SURABAYA",
+        "phone": "+62 895 2327 6639",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6730167,
+          -7.2560403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1566419737",
+      "properties": {
+        "@id": "way/1566419737",
+        "addr:full": "Jl Raya Sumengko KM 30, Ds Sumengko, Kec Wringinanom, Kab Gresik, Jawa Timur",
+        "description": "Pabrik sepeda Thrill",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "PT Lajurkarsa Global Industri",
+        "phone": "+62 31-35912668",
+        "website": "https://www.thrillbicycle.com",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5639144,
+          -7.3866902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1566419738",
+      "properties": {
+        "@id": "way/1566419738",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5630428,
+          -7.3863974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1566419740",
+      "properties": {
+        "@id": "way/1566419740",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5644285,
+          -7.3869097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1566419741",
+      "properties": {
+        "@id": "way/1566419741",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.564681,
+          -7.3874157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1566419742",
+      "properties": {
+        "@id": "way/1566419742",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5645775,
+          -7.3867498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854762",
+      "properties": {
+        "@id": "way/1574854762",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7583103,
+          -7.3920283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854763",
+      "properties": {
+        "@id": "way/1574854763",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7571492,
+          -7.3916469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854764",
+      "properties": {
+        "@id": "way/1574854764",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7558645,
+          -7.3913094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854765",
+      "properties": {
+        "@id": "way/1574854765",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan Astrio",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7589136,
+          -7.3921598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854766",
+      "properties": {
+        "@id": "way/1574854766",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7541058,
+          -7.3906323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854767",
+      "properties": {
+        "@id": "way/1574854767",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan Sinar Gedangan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7517749,
+          -7.3933005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854768",
+      "properties": {
+        "@id": "way/1574854768",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Lezen Indonesia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7586602,
+          -7.3903331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854769",
+      "properties": {
+        "@id": "way/1574854769",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7559404,
+          -7.3892239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854770",
+      "properties": {
+        "@id": "way/1574854770",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7516593,
+          -7.3904528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854771",
+      "properties": {
+        "@id": "way/1574854771",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Meiko Abadi 3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7545752,
+          -7.3937544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854772",
+      "properties": {
+        "@id": "way/1574854772",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7498478,
+          -7.3888271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854773",
+      "properties": {
+        "@id": "way/1574854773",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Suryasukses Abadi Prima",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7502138,
+          -7.3901789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854774",
+      "properties": {
+        "@id": "way/1574854774",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Meiko Abadi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7484445,
+          -7.3901811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854775",
+      "properties": {
+        "@id": "way/1574854775",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7470387,
+          -7.3902122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854776",
+      "properties": {
+        "@id": "way/1574854776",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Tanrise Westgate Diamond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7463477,
+          -7.390439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854777",
+      "properties": {
+        "@id": "way/1574854777",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7456176,
+          -7.3903987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854778",
+      "properties": {
+        "@id": "way/1574854778",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Tritan Hub",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7451599,
+          -7.3903321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854779",
+      "properties": {
+        "@id": "way/1574854779",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7435924,
+          -7.3901744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574854782",
+      "properties": {
+        "@id": "way/1574854782",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Tritan Point",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7418429,
+          -7.3899295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577321885",
+      "properties": {
+        "@id": "way/1577321885",
+        "depot": "container",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.729804,
+          -7.2180415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577321887",
+      "properties": {
+        "@id": "way/1577321887",
+        "building": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7355922,
+          -7.2068252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1581995174",
+      "properties": {
+        "@id": "way/1581995174",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Gedangan Industrial Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7132142,
+          -7.3789216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1581995175",
+      "properties": {
+        "@id": "way/1581995175",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.72363,
+          -7.3845598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583684089",
+      "properties": {
+        "@id": "way/1583684089",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Glopipe",
+        "operator": "Global Pipa Nusantara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5724599,
+          -7.3773671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583684094",
+      "properties": {
+        "@id": "way/1583684094",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Legundi Sumo Estate",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5773925,
+          -7.3774483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583684123",
+      "properties": {
+        "@id": "way/1583684123",
+        "landuse": "industrial",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6034556,
+          -7.3561146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583684132",
+      "properties": {
+        "@id": "way/1583684132",
+        "industrial": "warehouse",
+        "landuse": "industrial",
+        "name": "Pergudangan Kencana Trosobo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6251947,
+          -7.3770679
+        ]
+      }
+    }
+  ]
+}
