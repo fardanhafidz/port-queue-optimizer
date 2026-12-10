@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from pathlib import Path
+import hashlib
 import json
 from typing import Any
 
@@ -16,6 +17,17 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TRAVEL_PATH = (
     REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "travel_data.csv"
 )
+DEFAULT_GRAPH_PATH = DEFAULT_TRAVEL_PATH.with_name("road_network_traffic_light.graphml.gz")
+DEFAULT_ROUTING_WEIGHT = "travel_time_adjusted"
+
+
+def routing_artifacts(config: dict[str, Any]) -> tuple[Path, Path, str]:
+    """Use the final network by default and honor explicit dataset overrides."""
+    return (
+        REPO_ROOT / config.get("travel_data_path", DEFAULT_TRAVEL_PATH),
+        REPO_ROOT / config.get("road_graph_path", DEFAULT_GRAPH_PATH),
+        config.get("routing_weight", DEFAULT_ROUTING_WEIGHT),
+    )
 
 ORDER_COLUMNS = (
     "order_id",
@@ -49,6 +61,7 @@ class Instance:
     vehicles: pd.DataFrame
     config: dict[str, Any]
     travel: pd.DataFrame
+    travel_path: Path | None = None
 
     # Numeric arrays used by the decoders.  Index order matches orders rows.
     order_ids: tuple[str, ...] = field(init=False)
@@ -146,7 +159,7 @@ class Schedule:
 
 def load_instance(
     instance_path: str | Path,
-    travel_path: str | Path = DEFAULT_TRAVEL_PATH,
+    travel_path: str | Path | None = None,
 ) -> Instance:
     """Load one ``orders.csv`` / ``vehicles.csv`` / ``scenario_config.json`` set."""
     path = Path(instance_path)
@@ -158,6 +171,14 @@ def load_instance(
     orders = pd.read_csv(path / "orders.csv")
     vehicles = pd.read_csv(path / "vehicles.csv")
     config = json.loads((path / "scenario_config.json").read_text(encoding="utf-8"))
+    expected_path, _, _ = routing_artifacts(config)
+    travel_path = expected_path if travel_path is None else Path(travel_path)
+    expected_hash = config.get("sources", {}).get("travel_data_sha256")
+    if expected_hash:
+        content = travel_path.read_bytes()
+        hashes = {hashlib.sha256(data).hexdigest() for data in (content, content.replace(b"\r\n", b"\n"))}
+        if expected_hash not in hashes:
+            raise ValueError(f"{travel_path} does not match the travel data for {path}")
     travel = pd.read_csv(travel_path)
     return Instance(
         name=str(config.get("instance_id", path.name)),
@@ -166,6 +187,7 @@ def load_instance(
         vehicles=vehicles,
         config=config,
         travel=travel,
+        travel_path=travel_path,
     )
 
 

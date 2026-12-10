@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from .data import DEFAULT_TRAVEL_PATH, load_instance, validate_schedule
+from .data import load_instance, routing_artifacts, validate_schedule
 from .decoder import decode_insertion
 from .ga import GAConfig, run_ga
 from .routes import animate_schedule
@@ -28,8 +28,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--travel",
         type=Path,
-        default=DEFAULT_TRAVEL_PATH,
-        help="travel_data.csv path",
+        help="travel_data.csv override; defaults to the final dataset",
     )
     parser.add_argument("--population", type=int, default=100)
     parser.add_argument("--generations", type=int, default=200)
@@ -67,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     instance = load_instance(args.instance, args.travel)
     output_dir = args.out or Path("results") / instance.name
+    _, _, routing_weight = routing_artifacts(instance.config)
     output_dir.mkdir(parents=True, exist_ok=True)
 
     config = GAConfig(
@@ -119,6 +119,8 @@ def main(argv: list[str] | None = None) -> int:
 
     summary = {
         "instance": instance.name,
+        "scenario": instance.config.get("scenario", "TL1"),
+        "routing_weight": routing_weight,
         "seed": best_result.seed,
         "decoder": args.decoder,
         "polished": polished,

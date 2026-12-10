@@ -20,17 +20,11 @@ import networkx as nx
 import numpy as np
 import pandas as pd
 
-from .data import Instance, Schedule
+from .data import DEFAULT_GRAPH_PATH, DEFAULT_ROUTING_WEIGHT, DEFAULT_TRAVEL_PATH, Instance, Schedule, routing_artifacts
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_GRAPH_PATH = (
-    REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "road_network_processed.graphml.gz"
-)
 DEFAULT_DEPOT_PATH = (
     REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "depot_snapped.csv"
-)
-DEFAULT_TRAVEL_PATH = (
-    REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "travel_data.csv"
 )
 DEFAULT_CUSTOMERS_PATH = (
     REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "customers_snapped.csv"
@@ -91,8 +85,10 @@ class RoadRouter:
         depot_path: str | Path = DEFAULT_DEPOT_PATH,
         travel_path: str | Path = DEFAULT_TRAVEL_PATH,
         customers_path: str | Path = DEFAULT_CUSTOMERS_PATH,
+        weight: str = DEFAULT_ROUTING_WEIGHT,
     ) -> None:
-        self.graph = self._load_graph(Path(graph_path))
+        self.weight = weight
+        self.graph = self._load_graph(Path(graph_path), weight)
         depot = pd.read_csv(depot_path).iloc[0]
         self.depot_node = str(int(depot["road_node"]))
         self.depot_point = (
@@ -109,7 +105,7 @@ class RoadRouter:
         self._route_cache: dict[tuple[str, str, float], Route] = {}
 
     @staticmethod
-    def _load_graph(path: Path) -> nx.MultiDiGraph:
+    def _load_graph(path: Path, weight: str) -> nx.MultiDiGraph:
         with gzip.open(path, "rb") as handle:
             graph = nx.read_graphml(handle)
         for _, data in graph.nodes(data=True):
@@ -117,18 +113,21 @@ class RoadRouter:
             data["y"] = float(data["y"])
         for _, _, _, data in graph.edges(keys=True, data=True):
             data["travel_time"] = float(data["travel_time"])
+            data[weight] = float(data[weight])
             data["length"] = float(data.get("length", 0.0))
+            if not np.isfinite(data[weight]) or data[weight] < data["travel_time"] or data["travel_time"] <= 0:
+                raise ValueError(f"Invalid routing weight {weight!r} in {path}")
         return graph
 
     def _ensure_paths(self) -> None:
         if self._out_paths is not None:
             return
         _, out_paths = nx.single_source_dijkstra(
-            self.graph, self.depot_node, weight="travel_time"
+            self.graph, self.depot_node, weight=self.weight
         )
         reversed_graph = self.graph.reverse(copy=False)
         _, in_paths = nx.single_source_dijkstra(
-            reversed_graph, self.depot_node, weight="travel_time"
+            reversed_graph, self.depot_node, weight=self.weight
         )
         self._out_paths = out_paths
         self._in_paths_rev = in_paths
@@ -136,9 +135,7 @@ class RoadRouter:
     def _node_point(self, node: str) -> tuple[float, float]:
         return float(self.graph.nodes[node]["x"]), float(self.graph.nodes[node]["y"])
 
-    def _edge_polyline(self, start: str, end: str) -> list[tuple[float, float]]:
-        edges = self.graph[start][end]
-        data = min(edges.values(), key=lambda item: float(item["travel_time"]))
+    def _edge_polyline(self, start: str, end: str, data: dict) -> list[tuple[float, float]]:
         value = data.get("geometry")
         points = (
             _parse_linestring(value)
@@ -166,33 +163,23 @@ class RoadRouter:
             )
 
         edge_points: list[list[tuple[float, float]]] = []
-        edge_times: list[float] = []
+        edge_times: list[tuple[float, float]] = []
         for start, end in zip(path[:-1], path[1:]):
-            edge_points.append(self._edge_polyline(start, end))
             edges = self.graph[start][end]
-            edge_times.append(
-                float(min(item["travel_time"] for item in edges.values()))
-            )
+            _, data = min(edges.items(), key=lambda item: (item[1][self.weight], item[1]["length"], item[0]))
+            edge_points.append(self._edge_polyline(start, end, data))
+            edge_times.append((data["travel_time"], data[self.weight] - data["travel_time"]))
 
-        total_edge_time = sum(edge_times)
-        if total_edge_time <= 0:
-            edge_times = [
-                float(sum(
-                    np.hypot(
-                        b[0] - a[0],
-                        b[1] - a[1],
-                    )
-                    for a, b in zip(points[:-1], points[1:])
-                ))
-                for points in edge_points
-            ]
-            total_edge_time = sum(edge_times) or 1.0
+        total_edge_time = sum(drive + delay for drive, delay in edge_times)
+        if not np.isclose(total_edge_time / 60, total_time, rtol=0, atol=1e-7):
+            raise ValueError("Route duration does not match the instance travel time")
+        scale = total_time / total_edge_time
 
         lons: list[float] = []
         lats: list[float] = []
         times: list[float] = []
         clock = 0.0
-        for points, edge_time in zip(edge_points, edge_times):
+        for points, (drive, delay) in zip(edge_points, edge_times):
             distances = [0.0]
             for first, second in zip(points[:-1], points[1:]):
                 distances.append(
@@ -200,15 +187,20 @@ class RoadRouter:
                     + float(np.hypot(second[0] - first[0], second[1] - first[1]))
                 )
             segment_length = distances[-1] or 1.0
-            scaled_time = total_time * edge_time / total_edge_time
             for index, (lon, lat) in enumerate(points):
-                point_time = clock + scaled_time * distances[index] / segment_length
+                point_time = clock + scale * drive * distances[index] / segment_length
                 if lons and abs(lon - lons[-1]) < 1e-12 and abs(lat - lats[-1]) < 1e-12:
                     continue
                 lons.append(lon)
                 lats.append(lat)
                 times.append(point_time)
-            clock += scaled_time
+            clock += scale * drive
+            if delay:
+                clock += scale * delay
+                lon, lat = points[-1]
+                lons.append(lon)
+                lats.append(lat)
+                times.append(clock)
 
         if not lons:
             lon, lat = self._node_point(path[0])
@@ -413,7 +405,9 @@ def animate_schedule(
     if frames < 2:
         raise ValueError("frames must be at least 2")
 
-    router = router or RoadRouter()
+    if router is None:
+        travel_path, graph_path, weight = routing_artifacts(instance.config)
+        router = RoadRouter(graph_path=graph_path, travel_path=instance.travel_path or travel_path, weight=weight)
     routes = router.routes_for_instance(instance)
     vehicles = list(schedule.vehicles_used)
     motion = {
