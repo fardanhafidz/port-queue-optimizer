@@ -28,7 +28,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--travel",
         type=Path,
-        help="travel_data.csv override; defaults to the final dataset",
+        help="travel_data.csv override; defaults to the instance's travel data",
     )
     parser.add_argument("--population", type=int, default=100)
     parser.add_argument("--generations", type=int, default=200)
@@ -54,7 +54,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--out",
         type=Path,
         default=None,
-        help="output directory (default: results/<instance>)",
+        help="output directory (default: results/<instance> or results/traffic_refined/<instance>)",
     )
     parser.add_argument("--animate", action="store_true", help="write schedule.gif")
     parser.add_argument("--frames", type=int, default=80)
@@ -65,7 +65,9 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     instance = load_instance(args.instance, args.travel)
-    output_dir = args.out or Path("results") / instance.name
+    scenario = instance.config.get("scenario", "S0")
+    results_dir = Path("results") / "traffic_refined" if scenario == "TL1" else Path("results")
+    output_dir = args.out or results_dir / instance.name
     _, _, routing_weight = routing_artifacts(instance.config)
     output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -119,7 +121,7 @@ def main(argv: list[str] | None = None) -> int:
 
     summary = {
         "instance": instance.name,
-        "scenario": instance.config.get("scenario", "TL1"),
+        "scenario": scenario,
         "routing_weight": routing_weight,
         "seed": best_result.seed,
         "decoder": args.decoder,

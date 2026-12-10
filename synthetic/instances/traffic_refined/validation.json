@@ -1,0 +1,134 @@
+{
+  "selected_scenario": "TL1",
+  "feasibility": {
+    "S0": {
+      "tiny": {
+        "n_orders": 8,
+        "unique_customers": 8,
+        "workload_min": 651.925551975,
+        "trip_min": 60.315269113,
+        "trip_mean": 81.490693996875,
+        "trip_max": 91.890366516,
+        "fleet_lower_bound": 2,
+        "vehicles_available": 3,
+        "reference_vehicles_used": 2,
+        "reference_makespan_min": 348.406221228,
+        "reference_active_span_min": 684.577730324,
+        "restricted_orders": 6,
+        "feasible": true
+      },
+      "baseline_100": {
+        "n_orders": 100,
+        "unique_customers": 67,
+        "workload_min": 8532.672791874,
+        "trip_min": 51.666985552,
+        "trip_mean": 85.32672791874,
+        "trip_max": 114.006418046,
+        "fleet_lower_bound": 16,
+        "vehicles_available": 18,
+        "reference_vehicles_used": 17,
+        "reference_makespan_min": 539.17494771,
+        "reference_active_span_min": 8903.843396991,
+        "restricted_orders": 75,
+        "feasible": true
+      }
+    },
+    "TL1": {
+      "tiny": {
+        "n_orders": 8,
+        "unique_customers": 8,
+        "workload_min": 689.987619826,
+        "trip_min": 66.401208423,
+        "trip_mean": 86.24845247825,
+        "trip_max": 96.011184678,
+        "fleet_lower_bound": 2,
+        "vehicles_available": 3,
+        "reference_vehicles_used": 2,
+        "reference_makespan_min": 372.065149917,
+        "reference_active_span_min": 726.956838607,
+        "restricted_orders": 6,
+        "feasible": true
+      },
+      "baseline_100": {
+        "n_orders": 100,
+        "unique_customers": 67,
+        "workload_min": 9014.743146497998,
+        "trip_min": 51.666985552,
+        "trip_mean": 90.14743146497999,
+        "trip_max": 118.782641402,
+        "fleet_lower_bound": 17,
+        "vehicles_available": 19,
+        "reference_vehicles_used": 18,
+        "reference_makespan_min": 539.999067487,
+        "reference_active_span_min": 9317.518343839,
+        "restricted_orders": 75,
+        "feasible": true
+      }
+    }
+  },
+  "fixed_window_stress": {
+    "tiny": {
+      "s0_available_fleet": 3,
+      "updated_fleet_lower_bound": 2,
+      "original_reference_validator": "Layanan dimulai sebelum kendaraan tiba.",
+      "old_service_before_arrival": 6,
+      "old_finish_mismatch": 8,
+      "retimed_late_service": 0,
+      "retimed_after_shift": 0,
+      "retimed_overlapping_trips": 3,
+      "individually_impossible_orders": [],
+      "status": "feasible_with_S0_windows_and_fleet",
+      "heuristic_best_unserved": 0
+    },
+    "baseline_100": {
+      "s0_available_fleet": 18,
+      "updated_fleet_lower_bound": 17,
+      "original_reference_validator": "Layanan dimulai sebelum kendaraan tiba.",
+      "old_service_before_arrival": 69,
+      "old_finish_mismatch": 96,
+      "retimed_late_service": 4,
+      "retimed_after_shift": 6,
+      "retimed_overlapping_trips": 39,
+      "individually_impossible_orders": [],
+      "status": "feasibility_not_established",
+      "heuristic_best_unserved": 1
+    }
+  },
+  "bounds": {
+    "S0": {
+      "tiny": {
+        "fleet_lower_bound": 2,
+        "reference_fleet_upper_bound": 2,
+        "secondary_lower_bound_min": 651.925551975,
+        "primary_status": "proven_optimal"
+      },
+      "baseline_100": {
+        "fleet_lower_bound": 16,
+        "reference_fleet_upper_bound": 17,
+        "secondary_lower_bound_min": 8532.672791874,
+        "primary_status": "bounded"
+      }
+    },
+    "TL1": {
+      "tiny": {
+        "fleet_lower_bound": 2,
+        "reference_fleet_upper_bound": 2,
+        "secondary_lower_bound_min": 689.987619826,
+        "primary_status": "proven_optimal",
+        "exact": {
+          "status": "optimal_lexicographic",
+          "vehicles": 2,
+          "active_span_min": 689.9876198259999,
+          "validated": true,
+          "numeric_tolerance_min": 1e-07
+        }
+      },
+      "baseline_100": {
+        "fleet_lower_bound": 17,
+        "reference_fleet_upper_bound": 18,
+        "secondary_lower_bound_min": 9014.743146497998,
+        "primary_status": "bounded"
+      }
+    }
+  }
+}

@@ -1,6 +1,8 @@
 # port-queue-optimizer
 
-Penjadwalan truk pengiriman peti kemas dari satu depot simulasi di Tanjung Perak, Surabaya. Dataset final **TL1** memakai waktu perjalanan OpenStreetMap dengan delay tetap 60?120 detik pada **422 node sinyal OSM yang terpetakan**. Dijkstra menghitung rute dan durasi sebelum Genetic Algorithm berjalan. GA menyusun order ke kendaraan untuk meminimalkan jumlah truk, lalu total rentang waktu aktif.
+Proyek ini mempersiapkan simulasi penjadwalan truk kontainer dari Pelabuhan Tanjung Perak, Surabaya, untuk pengembangan Genetic Algorithm (GA). Data perjalanan OpenStreetMap dan acuan parameter Daily Drayage sudah digunakan untuk membentuk dua instance sintetis yang lolos validasi kelayakan.
+
+Metode, asumsi, skema file, dan hasil pengujian dijelaskan di [Dokumentasi preprocessing dan dataset sintetis](docs/PREPROCESSING.md).
 
 ## Tim Pengembang
 
@@ -12,52 +14,124 @@ Penjadwalan truk pengiriman peti kemas dari satu depot simulasi di Tanjung Perak
 | Fauzan Tamma Harish Kunfaza | 5054251035 |
 | Rasya Gonawi | 5054251036 |
 
-## Struktur
+## Struktur repositori
 
 ```text
 preprocessing/
-??? data/osm/             # Snapshot jalan, lokasi, dan sinyal OSM
-??? data/benchmark/       # Tiga workbook Daily Drayage
-??? hasil_preprocessing/ # Graph dasar dan final, snapping, delay, travel data, konfigurasi
-??? preprocessing_osm.ipynb
-??? preprocessing_daily_drayage.ipynb
-??? requirements.txt
-??? legacy/               # Source notebook eksplorasi
+├── preprocessing_osm.ipynb
+├── preprocessing_daily_drayage.ipynb
+├── requirements.txt
+├── data/
+│   ├── osm/                  # GeoJSON dan jaringan jalan GraphML
+│   └── benchmark/            # Workbook referensi Daily Drayage
+├── hasil_preprocessing/      # Hasil OSM dan parameter Daily Drayage
+└── legacy/                   # Notebook eksplorasi lama, peta, dan CSV awal
 synthetic/
-??? synthetic_generation.ipynb
-??? validate_instance.py
-??? instances/
-    ??? tiny/
-    ??? baseline_100/
-scheduler/                # Loader, decoder, GA, CLI, dan visualisasi
-docs/                     # Dokumentasi metodologi
+├── synthetic_generation.ipynb
+├── validate_instance.py
+└── instances/
+    ├── tiny/
+    └── baseline_100/
+scheduler/
+├── cli.py
+├── data.py
+├── decoder.py
+├── ga.py
+└── routes.py
 ```
 
-## Menjalankan pipeline
+## Skenario data
 
-1. Pilih kernel Python 3.13. Dari root repository, pasang dependensi.
+| Skenario | Data perjalanan | Instance |
+| --- | --- | --- |
+| S0 | [Estimasi waktu tanpa delay](preprocessing/hasil_preprocessing/travel_data.csv) | [Tiny](synthetic/instances/tiny/) dan [baseline](synthetic/instances/baseline_100/) |
+| TL1 | [Waktu dan delay pada 422 node sinyal OSM](preprocessing/hasil_preprocessing/traffic_refined/travel_data.csv) | [Tiny](synthetic/instances/traffic_refined/tiny/) dan [baseline](synthetic/instances/traffic_refined/baseline_100/) |
 
-   ```powershell
-   python -m pip install -r preprocessing/requirements.txt
-   ```
+Dijkstra menghitung rute dan durasi sebelum GA berjalan. Untuk mengikuti skenario TL1, jalankan notebook OSM lalu notebook synthetic. Kedua notebook membaca S0 yang tersimpan dengan pengaturan awal. Perbandingan sensitivitas dan validasi jadwal tersimpan di [hasil OSM](preprocessing/hasil_preprocessing/traffic_refined/comparison.csv) dan [hasil synthetic](synthetic/instances/traffic_refined/validation.json).
 
-2. Buka [notebook OSM](preprocessing/preprocessing_osm.ipynb) dan pilih **Run All** untuk menghitung ulang graph final dan travel data. Notebook memakai [delay yang dikunci](preprocessing/hasil_preprocessing/node_delays.csv) dan input lokal.
-3. Jalankan [notebook synthetic](synthetic/synthetic_generation.ipynb) untuk mereproduksi dan memvalidasi `tiny` serta `baseline_100`. [Notebook Daily Drayage](preprocessing/preprocessing_daily_drayage.ipynb) mendokumentasikan perolehan parameter acuan. Parameter ekspor yang tersimpan cukup untuk menjalankan generator.
-4. Coba scheduler dari root repo.
+```powershell
+python -m scheduler.cli --instance synthetic/instances/traffic_refined/tiny --population 20 --generations 10 --decoder insertion --seed 7 --animate
+```
 
-   ```powershell
-   python -m scheduler.cli --instance synthetic/instances/tiny --population 20 --generations 10 --decoder insertion --seed 7 --animate
-   ```
+Konfigurasi memilih CSV, graph, dan bobot secara otomatis. Keluaran TL1 masuk ke `results/traffic_refined/<instance>/`. Hasil S0 tersedia di [results/tiny](results/tiny/) dan [results/baseline_100](results/baseline_100/). Peta dan visualisasi eksplorasi awal tersedia di [preprocessing/legacy](preprocessing/legacy/).
 
-Ganti `--instance` dengan `synthetic/instances/baseline_100`, seed `42`, populasi `16`, dan generasi `12` untuk smoke test 100 order. Keluaran default ada di `results/<instance>/`. Loader menggunakan [travel data final](preprocessing/hasil_preprocessing/travel_data.csv) dan animasi menggunakan [graph final](preprocessing/hasil_preprocessing/road_network_traffic_light.graphml.gz) dengan bobot `travel_time_adjusted`. Gunakan `--travel` untuk dataset khusus yang sesuai dengan konfigurasi instance.
+## Menjalankan notebook
 
-## Dataset dan hasil
+Gunakan Python 3.13. Dari root repositori, pasang dependensi untuk kernel notebook.
 
-| Instance | Order / pelanggan | Batas bawah truk | LPT | Truk tersedia | Workload (menit) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Tiny | 8 / 8 | 2 | 2 | 3 | 689,99 |
-| Baseline 100 | 100 / 67 | 17 | 18 | 19 | 9.014,74 |
+```powershell
+python -m pip install -r preprocessing/requirements.txt
+```
 
-GA memakai `orders.csv`, `vehicles.csv`, dan `scenario_config.json`. Jadwal acuan `reference_schedule.csv` membuktikan kelayakan. Keluaran scheduler mencakup `best_schedule.csv`, `ga_history.csv`, `run_summary.json`, serta GIF dan PNG jika animasi diaktifkan.
+Pilih kernel Python tersebut di VS Code atau Jupyter dan jalankan notebook secara berurutan.
 
-Skema data, batas matematis, cara membuat instance baru, dan uji validasi dijelaskan di [Dokumentasi preprocessing](docs/PREPROCESSING.md).
+1. [Preprocessing OpenStreetMap](preprocessing/preprocessing_osm.ipynb) membaca snapshot lokal, membentuk data perjalanan, dan menyimpan graph berbobot serta konfigurasi preprocessing.
+2. [Preprocessing Daily Drayage](preprocessing/preprocessing_daily_drayage.ipynb) memeriksa workbook dan menyimpan [parameter benchmark dan simulasi](preprocessing/hasil_preprocessing/daily_drayage_parameters.json). Lokasi pelanggan tetap berasal dari OSM.
+3. [Synthetic generation](synthetic/synthetic_generation.ipynb) membuat dua instance dari perjalanan OSM dan parameter simulasi. Notebook memuat ulang file hasil, memvalidasi jadwal, dan menampilkan distribusi serta Gantt chart.
+
+| Hasil | Isi |
+| --- | --- |
+| [depot_snapped.csv](preprocessing/hasil_preprocessing/depot_snapped.csv) | Titik depot dan node jaringan jalan terpilih |
+| [customers_snapped.csv](preprocessing/hasil_preprocessing/customers_snapped.csv) | 110 kandidat pelanggan, node awal, dan node akhir |
+| [travel_data.csv](preprocessing/hasil_preprocessing/travel_data.csv) | Jarak dalam meter dan estimasi waktu dalam menit, untuk kedua arah pada 110 pelanggan |
+| [road_network_processed.graphml.gz](preprocessing/hasil_preprocessing/road_network_processed.graphml.gz) | Graph berarah dengan panjang edge dalam meter dan bobot waktu dalam detik |
+| [preprocessing_config.json](preprocessing/hasil_preprocessing/preprocessing_config.json) | Asumsi kecepatan dalam km/jam, depot, versi library, dan checksum data |
+
+Semua pelanggan memiliki rute pergi-pulang yang valid pada jaringan simulasi. C084 dipetakan ulang ke node yang terhubung dua arah dengan depot. Estimasi waktu menggunakan atribut dan asumsi kecepatan jaringan jalan. Data peta © kontributor OpenStreetMap. [Atribusi OpenStreetMap](https://www.openstreetmap.org/copyright)
+
+## Instance penjadwalan
+
+Tiny berisi 8 order dan baseline berisi 100 order. Keduanya memakai shift 540 menit, loading dan pelayanan masing-masing 15 menit, serta return handling 10 menit. Sebanyak 75% order mendapat window 60 menit untuk awal pelayanan. Armada tersedia ditentukan dari jadwal acuan LPT plus satu kendaraan cadangan.
+
+Tiap folder instance mempunyai `orders.csv`, `vehicles.csv`, `scenario_config.json`, dan `reference_schedule.csv`. Tiga file pertama merupakan masukan untuk GA. Jadwal acuan dipakai untuk membuktikan kelayakan dan disimpan terpisah dari masukan tersebut. Baseline memakai 17 kendaraan pada jadwal acuan, dengan lower bound 16 dan 18 kendaraan tersedia. Jumlah minimum kendaraan masih perlu diuji. Objektif usulan memprioritaskan jumlah kendaraan, kemudian total rentang waktu aktif kendaraan.
+
+## Implementasi awal GA
+
+Paket `scheduler/` memuat loader instance, decoder, Genetic Algorithm, dan animasi rute. Chromosome berupa permutation `order_id`; decoder menentukan pembagian kendaraan. Dua decoder tersedia:
+
+- `append`: cepat, dipakai di dalam GA.
+- `insertion`: lebih lambat, mencoba semua posisi sisip pada truk yang sudah dipakai.
+
+Contoh menjalankan instance `tiny` dan membuat GIF:
+
+```bash
+python -m scheduler.cli \
+  --instance synthetic/instances/tiny \
+  --population 100 --generations 200 --patience 50 \
+  --seed 7 --runs 1 \
+  --out results/tiny --animate --frames 80 --fps 10
+```
+
+Untuk `baseline_100`, gunakan decoder insertion dan parameter kecil saat pengembangan:
+
+```bash
+python -m scheduler.cli \
+  --instance synthetic/instances/baseline_100 \
+  --population 12 --generations 12 --patience 5 \
+  --seed 42 --runs 1 --decoder insertion \
+  --out results/baseline_100
+```
+
+Smoke test yang sudah dijalankan:
+
+| Instance | Decoder | Hasil |
+| --- | --- | --- |
+| `tiny` | `append` | 2 truk, active span 651,9256 menit; ini sama dengan lower bound |
+| `baseline_100` | `insertion` | 17 truk, active span 8.576,023 menit; 16 truk masih lower bound |
+
+Hasil yang ditulis ke folder `--out`:
+
+| Berkas | Isi |
+| --- | --- |
+| `best_schedule.csv` | Jadwal terbaik: order, kendaraan, mulai loading, mulai layanan, selesai |
+| `ga_history.csv` | Fitness terbaik dan rata-rata per generasi untuk setiap run |
+| `run_summary.json` | Parameter, fitness, hasil validasi, dan ringkasan setiap run |
+| `schedule.gif` | Animasi pergerakan truk pada jaringan jalan |
+| `schedule_preview.png` | Cuplikan frame tengah animasi |
+
+Gunakan `--decoder insertion` atau `--polish` bila ingin decoder yang lebih agresif dalam menghemat kendaraan. `reference_schedule.csv` bukan solusi optimal; jadwal acuan hanya membuktikan kelayakan dan masih mengandung jeda acak.
+
+## Referensi Paper
+
+- Referensi metodologi penjadwalan drayage. Model lokal memakai satu depot dan hard time window pelanggan. Model paper juga membahas appointment terminal dan separation mode. [Huang et al. (2024)](https://doi.org/10.1016/j.cie.2024.110307)
+- Referensi workbook Daily Drayage. [Daily Drayage Problem](https://zenodo.org/records/18071390)

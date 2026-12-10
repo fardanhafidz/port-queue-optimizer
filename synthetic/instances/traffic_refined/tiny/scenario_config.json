@@ -1,0 +1,78 @@
+{
+  "instance_id": "tiny",
+  "seed": 7,
+  "n_orders": 8,
+  "time_unit": "minute",
+  "planning_horizon_min": 540,
+  "loading_min": 15,
+  "service_min": 15,
+  "return_handling_min": 10,
+  "time_window_width_min": 60,
+  "time_window_coverage": 0.75,
+  "fleet_lower_bound": 2,
+  "vehicles_available": 3,
+  "fleet_strategy": "workload lower bound, LPT feasibility, one spare",
+  "random_idle_cap_min": 10,
+  "depot_node": 6794875720,
+  "sources": {
+    "travel_data_sha256": "64a53bea7cfb0b70124ae1684bf368307207f3b22844bfea874d6420ec3b1834",
+    "parameters_sha256": "72a8426e01a91406c2cb67948f8bd0b89c10ef8a4ee8df923cd7a5b4b25766a5"
+  },
+  "scenario": "TL1",
+  "routing_weight": "travel_time_adjusted",
+  "traffic_light_enabled": true,
+  "intersection_definition": "Mapped OSM node tagged highway=traffic_signals",
+  "delay_distribution": "uniform",
+  "delay_min_sec": 60,
+  "delay_max_sec": 120,
+  "traffic_light_seed": 42,
+  "total_workload": 689.9876198259999,
+  "reference_fleet_usage": 2,
+  "time_window_generation_method": "uniform anchored at reference service start; restricted order IDs frozen",
+  "demand": {
+    "orders": [
+      [
+        "O005",
+        "C064"
+      ],
+      [
+        "O001",
+        "C104"
+      ],
+      [
+        "O008",
+        "C025"
+      ],
+      [
+        "O003",
+        "C076"
+      ],
+      [
+        "O007",
+        "C092"
+      ],
+      [
+        "O004",
+        "C099"
+      ],
+      [
+        "O006",
+        "C086"
+      ],
+      [
+        "O002",
+        "C069"
+      ]
+    ],
+    "restricted_order_ids": [
+      "O005",
+      "O008",
+      "O003",
+      "O007",
+      "O006",
+      "O002"
+    ]
+  },
+  "travel_data_path": "preprocessing/hasil_preprocessing/traffic_refined/travel_data.csv",
+  "road_graph_path": "preprocessing/hasil_preprocessing/traffic_refined/road_network_traffic_light.graphml.gz"
+}

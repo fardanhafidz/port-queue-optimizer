@@ -17,12 +17,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TRAVEL_PATH = (
     REPO_ROOT / "preprocessing" / "hasil_preprocessing" / "travel_data.csv"
 )
-DEFAULT_GRAPH_PATH = DEFAULT_TRAVEL_PATH.with_name("road_network_traffic_light.graphml.gz")
-DEFAULT_ROUTING_WEIGHT = "travel_time_adjusted"
+DEFAULT_GRAPH_PATH = DEFAULT_TRAVEL_PATH.with_name("road_network_processed.graphml.gz")
+DEFAULT_ROUTING_WEIGHT = "travel_time"
 
 
 def routing_artifacts(config: dict[str, Any]) -> tuple[Path, Path, str]:
-    """Use the final network by default and honor explicit dataset overrides."""
+    """Use the S0 network by default and honor the instance's routing paths."""
     return (
         REPO_ROOT / config.get("travel_data_path", DEFAULT_TRAVEL_PATH),
         REPO_ROOT / config.get("road_graph_path", DEFAULT_GRAPH_PATH),

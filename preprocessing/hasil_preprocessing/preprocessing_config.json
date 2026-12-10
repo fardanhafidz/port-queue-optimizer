@@ -1,6 +1,4 @@
 {
-  "scenario": "TL1",
-  "traffic_light_enabled": true,
   "depot_osm_id": "way/138096139",
   "depot_node": 6794875720,
   "depot_snap_distance_m": 530.82,
@@ -9,6 +7,7 @@
   "graph_edges": 172004,
   "removed_invalid_speed_edges": 30,
   "snapping_method": "nearest_node_with_round_trip_resnap",
+  "routing_weight": "travel_time",
   "speed_model": "maxspeed with highway-class imputation and fallback",
   "speed_reference_kph": {
     "motorway": 60,
@@ -33,34 +32,9 @@
     "osmnx": "2.2.0",
     "networkx": "3.6.1"
   },
-  "delay_distribution": "uniform",
-  "delay_min_sec": 60,
-  "delay_max_sec": 120,
-  "traffic_light_seed": 42,
-  "delay_is_static": true,
-  "edge_delay_rule": "travel_time_adjusted = travel_time + delay at destination",
-  "routing_weight": "travel_time_adjusted",
-  "snapshot_timestamp": "2026-12-03T07:58:28Z",
-  "intersection_definition": "Mapped OSM node tagged highway=traffic_signals",
-  "traffic_light_count": 422,
-  "traffic_signal_mapping": {
-    "tagged_signal_records_in_snapshot_bbox": 554,
-    "signal_direct_matches": 92,
-    "signal_spatial_matches": 414,
-    "unmatched_signal_records": 48,
-    "duplicate_mappings_merged": 84,
-    "spatial_match_crs": "EPSG:32749",
-    "spatial_match_distance_limit_m": 25.0
-  },
   "sha256": {
     "export.geojson": "b1d220782fafaa8c47e46d6af7713b48919428edc22fde16ffdc5505c1a0943b",
     "road_network_raw.graphml": "f97200ca53df082623ad1dfa73ffb36a9b6795750aa73fded2a085c4edbac2cf",
-    "signal_snapshot": "a8a9b87e3dac10ca30a7cdb99dada531dfd9201740cb45ba8b9507d4d132a670",
-    "road_network_processed.graphml.gz": "63bb8850f866883d153f6bddc25001bb7078c1378397de97cfb5302615bc279b",
-    "customers_snapped.csv": "43867d1cf4f999bc814f606eade303538097665ddef308afc364efbde46753ef",
-    "depot_snapped.csv": "4e365eaf9563d7eba82b911c1ca931a4741ee835d8fb4059c16edd5d39ed81eb",
-    "node_delays.csv": "fadd453416621c0a7f4cc43feb13741938f6a428834d3a55481f7e9056603a8c",
-    "travel_data.csv": "64a53bea7cfb0b70124ae1684bf368307207f3b22844bfea874d6420ec3b1834"
-  },
-  "checksum_text_line_endings": "LF"
+    "travel_data.csv": "fd52420904f376baa26bc31ba0acbfbed29759e5b78de575010854503ecfe76a"
+  }
 }

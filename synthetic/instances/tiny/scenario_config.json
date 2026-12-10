@@ -12,65 +12,11 @@
   "fleet_lower_bound": 2,
   "vehicles_available": 3,
   "fleet_strategy": "workload lower bound, LPT feasibility, one spare",
+  "customer_sampling": "uniform with replacement",
   "random_idle_cap_min": 10,
   "depot_node": 6794875720,
   "sources": {
-    "travel_data_sha256": "64a53bea7cfb0b70124ae1684bf368307207f3b22844bfea874d6420ec3b1834",
-    "parameters_sha256": "72a8426e01a91406c2cb67948f8bd0b89c10ef8a4ee8df923cd7a5b4b25766a5"
-  },
-  "scenario": "TL1",
-  "routing_weight": "travel_time_adjusted",
-  "traffic_light_enabled": true,
-  "intersection_definition": "Mapped OSM node tagged highway=traffic_signals",
-  "delay_distribution": "uniform",
-  "delay_min_sec": 60,
-  "delay_max_sec": 120,
-  "traffic_light_seed": 42,
-  "total_workload": 689.9876198259999,
-  "reference_fleet_usage": 2,
-  "time_window_generation_method": "uniform anchored at reference service start; restricted order IDs frozen",
-  "demand": {
-    "orders": [
-      [
-        "O005",
-        "C064"
-      ],
-      [
-        "O001",
-        "C104"
-      ],
-      [
-        "O008",
-        "C025"
-      ],
-      [
-        "O003",
-        "C076"
-      ],
-      [
-        "O007",
-        "C092"
-      ],
-      [
-        "O004",
-        "C099"
-      ],
-      [
-        "O006",
-        "C086"
-      ],
-      [
-        "O002",
-        "C069"
-      ]
-    ],
-    "restricted_order_ids": [
-      "O005",
-      "O008",
-      "O003",
-      "O007",
-      "O006",
-      "O002"
-    ]
+    "travel_data_sha256": "fd52420904f376baa26bc31ba0acbfbed29759e5b78de575010854503ecfe76a",
+    "parameters_sha256": "10383d005d2348239d655d08802d679d287075747788485b6b427f47a13989ab"
   }
 }
