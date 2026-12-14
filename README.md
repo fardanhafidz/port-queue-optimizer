@@ -12,7 +12,7 @@ Metode, asumsi, skema file, dan hasil pengujian dijelaskan di [Dokumentasi prepr
 | Hilal Tsabitul Azmi Arba'i | 5054251008 |
 | Firdaus Mangkona | 5054251003 |
 | Fauzan Tamma Harish Kunfaza | 5054251035 |
-| Rasya Gonawi | 5054251036 |
+| Rasya Gonawi | 5054251032 |
 
 ## Struktur repositori
 
