@@ -176,7 +176,11 @@ def load_instance(
     expected_hash = config.get("sources", {}).get("travel_data_sha256")
     if expected_hash:
         content = travel_path.read_bytes()
-        hashes = {hashlib.sha256(data).hexdigest() for data in (content, content.replace(b"\r\n", b"\n"))}
+        normalized = content.replace(b"\r\n", b"\n")
+        hashes = {
+            hashlib.sha256(data).hexdigest()
+            for data in (content, normalized, normalized.replace(b"\n", b"\r\n"))
+        }
         if expected_hash not in hashes:
             raise ValueError(f"{travel_path} does not match the travel data for {path}")
     travel = pd.read_csv(travel_path)

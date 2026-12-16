@@ -1,0 +1,6 @@
+algorithm,instance,scenario,decoder,run,seed,unserved_orders,vehicles_used,active_span_min,runtime_sec,fitness_evaluations,generations_run,feasible
+GA,baseline_100,S0,append,1,42,0,18,8596.392778911999,7.058137799962424,1027,40,True
+GA,baseline_100,S0,append,2,43,0,18,8608.373895715,5.147506900015287,729,28,True
+GA,baseline_100,S0,append,3,44,0,17,8566.39085375,6.789787800051272,1025,40,True
+GA,baseline_100,S0,append,4,45,0,18,8610.101136966,3.6730072000063956,516,20,True
+GA,baseline_100,S0,append,5,46,0,18,8603.201425936997,4.317012900020927,603,22,True
