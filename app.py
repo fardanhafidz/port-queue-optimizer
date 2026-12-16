@@ -14,6 +14,7 @@ import streamlit as st
 
 from scheduler.data import load_instance, validate_schedule
 from scheduler.ga import GAConfig, run_ga
+from scheduler.gwo import COMPARISON_COLUMNS, GWOConfig, run_gwo
 
 ROOT = Path(__file__).resolve().parent
 
@@ -128,7 +129,8 @@ def build_summary(result_bundle: dict[str, Any]) -> dict[str, Any]:
         {
             "instance": result_bundle["instance_label"],
             "scenario": result_bundle["scenario"],
-            "algorithm": "Genetic Algorithm",
+            "algorithm": result_bundle.get("algorithm_label", "Genetic Algorithm"),
+            "algorithm_code": result_bundle.get("algorithm", "GA"),
             "decoder": result_bundle["decoder"],
             "seed_start": result_bundle["seed_start"],
             "config": result_bundle["config"],
@@ -149,7 +151,7 @@ def render_overview(instance, instance_label: str) -> None:
     page_header(
         "PORT OPERATIONS · OPTIMIZATION DASHBOARD",
         "Tanjung Perak Logistics Optimizer",
-        "Dashboard simulasi penjadwalan distribusi peti kemas berbasis Genetic Algorithm.",
+        "Dashboard simulasi penjadwalan distribusi peti kemas berbasis Genetic Algorithm (GA) dan Discrete Grey Wolf Optimizer (DGWO).",
     )
 
     st.markdown('<div class="section-label">Dataset overview</div>', unsafe_allow_html=True)
@@ -164,7 +166,8 @@ def render_overview(instance, instance_label: str) -> None:
         st.subheader("Ringkasan instance")
         st.write(f"**Dataset:** {instance_label}")
         st.write(f"**Skenario perjalanan:** {scenario}")
-        st.write(f"**Decoder yang tersedia:** Append dan Insertion")
+        st.write("**Algoritma tersedia:** Genetic Algorithm (GA) dan Discrete GWO (DGWO)")
+        st.write("**Decoder yang tersedia:** Append dan Insertion")
         st.write(f"**Fleet lower bound:** {instance.config.get('fleet_lower_bound', 'Tidak tercantum')}")
         st.write(f"**Time window coverage:** {100 * float(instance.config.get('time_window_coverage', 0)):.0f}%")
         st.write(f"**Lebar time window:** {instance.config.get('time_window_width_min', '—')} menit")
@@ -210,7 +213,19 @@ def render_overview(instance, instance_label: str) -> None:
     )
 
 
-def run_ga_experiment(instance, instance_label: str, instance_path: str, config: GAConfig, decoder: str, seed: int, runs: int):
+def _run_experiment(
+    *,
+    algorithm: str,
+    algorithm_label: str,
+    instance,
+    instance_label: str,
+    instance_path: str,
+    config_dict: dict[str, Any],
+    decoder: str,
+    seed: int,
+    runs: int,
+    runner,
+) -> dict[str, Any]:
     run_results = []
     run_summaries = []
     progress = st.progress(0, text="Menyiapkan optimasi...")
@@ -219,9 +234,9 @@ def run_ga_experiment(instance, instance_label: str, instance_path: str, config:
 
     for run_index in range(runs):
         run_seed = seed + run_index
-        status.info(f"Menjalankan GA · run {run_index + 1}/{runs} · seed {run_seed}")
+        status.info(f"Menjalankan {algorithm} · run {run_index + 1}/{runs} · seed {run_seed}")
         run_started = time.perf_counter()
-        result = run_ga(instance, config, seed=run_seed, mode=decoder)
+        result = runner(run_seed)
         run_runtime_sec = time.perf_counter() - run_started
         run_results.append(result)
 
@@ -238,9 +253,14 @@ def run_ga_experiment(instance, instance_label: str, instance_path: str, config:
             run_validation is not None and run_validation.get("feasible", False)
         )
 
+        step_count = getattr(
+            result,
+            "generations_run",
+            getattr(result, "iterations_run", 0),
+        )
         run_summaries.append(
             {
-                "algorithm": "GA",
+                "algorithm": algorithm,
                 "instance": instance.name,
                 "scenario": instance.config.get("scenario", "S0"),
                 "decoder": decoder,
@@ -252,7 +272,7 @@ def run_ga_experiment(instance, instance_label: str, instance_path: str, config:
                 "makespan_min": result.best_schedule.makespan,
                 "runtime_sec": run_runtime_sec,
                 "fitness_evaluations": result.unique_evaluations,
-                "generations_run": result.generations_run,
+                "iterations_run": step_count,
                 "feasible": run_feasible,
                 "validation_error": run_validation_error,
                 "fitness": list(result.best_schedule.fitness),
@@ -278,21 +298,14 @@ def run_ga_experiment(instance, instance_label: str, instance_path: str, config:
     status.empty()
 
     return {
+        "algorithm": algorithm,
+        "algorithm_label": algorithm_label,
         "instance_label": instance_label,
         "instance_path": instance_path,
         "scenario": instance.config.get("scenario", "S0"),
         "decoder": decoder,
         "seed_start": seed,
-        "config": {
-            "population_size": config.population_size,
-            "generations": config.generations,
-            "tournament_size": config.tournament_size,
-            "crossover_probability": config.crossover_probability,
-            "mutation_probability": config.mutation_probability,
-            "elitism": config.elitism,
-            "patience": config.patience,
-            "runs": runs,
-        },
+        "config": {**config_dict, "runs": runs},
         "best_result": best_result,
         "all_results": run_results,
         "run_summaries": run_summaries,
@@ -302,33 +315,106 @@ def run_ga_experiment(instance, instance_label: str, instance_path: str, config:
     }
 
 
-def render_optimization(instance, instance_label: str, instance_path: str, controls: dict[str, Any]) -> None:
-    page_header(
-        "OPTIMIZATION WORKSPACE",
-        "Jalankan Genetic Algorithm",
-        "Atur parameter pencarian, jalankan optimasi, lalu periksa jadwal terbaik yang dihasilkan.",
-    )
-    st.info(
-        "Versi dashboard ini mengintegrasikan GA yang sudah tersedia di repository. DGWO akan ditambahkan setelah modul scheduler/gwo.py siap dan memiliki interface yang sama."
+def run_ga_experiment(instance, instance_label: str, instance_path: str, config: GAConfig, decoder: str, seed: int, runs: int):
+    return _run_experiment(
+        algorithm="GA",
+        algorithm_label="Genetic Algorithm",
+        instance=instance,
+        instance_label=instance_label,
+        instance_path=instance_path,
+        config_dict={
+            "population_size": config.population_size,
+            "generations": config.generations,
+            "tournament_size": config.tournament_size,
+            "crossover_probability": config.crossover_probability,
+            "mutation_probability": config.mutation_probability,
+            "elitism": config.elitism,
+            "patience": config.patience,
+        },
+        decoder=decoder,
+        seed=seed,
+        runs=runs,
+        runner=lambda run_seed: run_ga(instance, config, seed=run_seed, mode=decoder),
     )
 
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Instance", instance_label.split(" · ")[0])
-    c2.metric("Jumlah order", instance.n_orders)
-    c3.metric("Decoder", controls["decoder"].capitalize())
+
+def run_gwo_experiment(instance, instance_label: str, instance_path: str, config: GWOConfig, decoder: str, seed: int, runs: int):
+    return _run_experiment(
+        algorithm="DGWO",
+        algorithm_label="Discrete Grey Wolf Optimizer",
+        instance=instance,
+        instance_label=instance_label,
+        instance_path=instance_path,
+        config_dict={
+            "pack_size": config.pack_size,
+            "iterations": config.iterations,
+            "patience": config.patience,
+            "a_start": config.a_start,
+            "use_heuristic_seeds": config.use_heuristic_seeds,
+        },
+        decoder=decoder,
+        seed=seed,
+        runs=runs,
+        runner=lambda run_seed: run_gwo(instance, config, seed=run_seed, mode=decoder),
+    )
+
+
+def render_optimization(instance, instance_label: str, instance_path: str, controls: dict[str, Any]) -> None:
+    algorithm = controls["algorithm"]
+    if algorithm == "DGWO":
+        page_header(
+            "OPTIMIZATION WORKSPACE",
+            "Jalankan Discrete Grey Wolf Optimizer",
+            "Atur parameter kawanan serigala (pack), jalankan optimasi DGWO, lalu periksa jadwal terbaik yang dihasilkan.",
+        )
+        st.info(
+            "DGWO memakai representasi permutasi, 3 pemimpin unik (Alpha, Beta, Delta), kontrol eksplorasi-eksploitasi a: 2 -> 0, dan decoder yang sama dengan GA."
+        )
+    else:
+        page_header(
+            "OPTIMIZATION WORKSPACE",
+            "Jalankan Genetic Algorithm",
+            "Atur parameter pencarian, jalankan optimasi GA, lalu periksa jadwal terbaik yang dihasilkan.",
+        )
+        st.info(
+            "GA memakai representasi permutasi, tournament selection, Order Crossover (OX), swap mutation, dan elitism dengan decoder yang sama."
+        )
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Algoritma", algorithm)
+    c2.metric("Instance", instance_label.split(" · ")[0])
+    c3.metric("Jumlah order", instance.n_orders)
+    c4.metric("Decoder", controls["decoder"].capitalize())
 
     st.subheader("Konfigurasi algoritma")
-    config = GAConfig(
-        population_size=controls["population_size"],
-        generations=controls["generations"],
-        tournament_size=controls["tournament_size"],
-        crossover_probability=controls["crossover_probability"],
-        mutation_probability=controls["mutation_probability"],
-        elitism=controls["elitism"],
-        patience=controls["patience"],
-    )
-    config_df = pd.DataFrame(
-        [
+    if algorithm == "DGWO":
+        config = GWOConfig(
+            pack_size=controls["pack_size"],
+            iterations=controls["iterations"],
+            patience=controls["patience"],
+            a_start=controls["a_start"],
+            use_heuristic_seeds=controls["use_heuristic_seeds"],
+        )
+        config_rows = [
+            ("Pack size", config.pack_size),
+            ("Iterations", config.iterations),
+            ("a_start (linear -> 0)", config.a_start),
+            ("Heuristic seeding", "Aktif" if config.use_heuristic_seeds else "Nonaktif"),
+            ("Patience", config.patience),
+            ("Independent runs", controls["runs"]),
+            ("Seed awal", controls["seed"]),
+        ]
+    else:
+        config = GAConfig(
+            population_size=controls["population_size"],
+            generations=controls["generations"],
+            tournament_size=controls["tournament_size"],
+            crossover_probability=controls["crossover_probability"],
+            mutation_probability=controls["mutation_probability"],
+            elitism=controls["elitism"],
+            patience=controls["patience"],
+        )
+        config_rows = [
             ("Population size", config.population_size),
             ("Generations", config.generations),
             ("Tournament size", config.tournament_size),
@@ -338,24 +424,40 @@ def render_optimization(instance, instance_label: str, instance_path: str, contr
             ("Patience", config.patience),
             ("Independent runs", controls["runs"]),
             ("Seed awal", controls["seed"]),
-        ],
-        columns=["Parameter", "Nilai"],
-    )
+        ]
+    config_df = pd.DataFrame(config_rows, columns=["Parameter", "Nilai"])
     st.dataframe(config_df, width="stretch", hide_index=True)
 
-    if st.button("▶  Jalankan optimasi GA", type="primary", width="stretch"):
+    if st.button(f"▶  Jalankan optimasi {algorithm}", type="primary", width="stretch"):
         try:
-            with st.spinner("GA sedang mengevaluasi kandidat jadwal..."):
-                result_bundle = run_ga_experiment(
-                    instance=instance,
-                    instance_label=instance_label,
-                    instance_path=instance_path,
-                    config=config,
-                    decoder=controls["decoder"],
-                    seed=controls["seed"],
-                    runs=controls["runs"],
-                )
+            with st.spinner(f"{algorithm} sedang mengevaluasi kandidat jadwal..."):
+                if algorithm == "DGWO":
+                    result_bundle = run_gwo_experiment(
+                        instance=instance,
+                        instance_label=instance_label,
+                        instance_path=instance_path,
+                        config=config,
+                        decoder=controls["decoder"],
+                        seed=controls["seed"],
+                        runs=controls["runs"],
+                    )
+                else:
+                    result_bundle = run_ga_experiment(
+                        instance=instance,
+                        instance_label=instance_label,
+                        instance_path=instance_path,
+                        config=config,
+                        decoder=controls["decoder"],
+                        seed=controls["seed"],
+                        runs=controls["runs"],
+                    )
             st.session_state["last_optimization"] = result_bundle
+            session_key = (
+                "last_dgwo_optimization"
+                if algorithm == "DGWO"
+                else "last_ga_optimization"
+            )
+            st.session_state[session_key] = result_bundle
             st.session_state.pop("route_gif", None)
             schedule = result_bundle["best_result"].best_schedule
             if schedule.unserved:
@@ -392,7 +494,13 @@ def render_results() -> None:
     c3.metric("Order tidak terlayani", schedule.n_unserved)
     c4.metric("Runtime", f"{bundle['runtime_sec']:.2f} s")
 
-    st.markdown(f"**Instance:** {bundle['instance_label']}  ·  **Scenario:** {bundle['scenario']}  ·  **Decoder:** {bundle['decoder']}  ·  **Fitness:** `{fitness}`")
+    st.markdown(
+        f"**Algoritma:** {bundle.get('algorithm', 'GA')}  ·  "
+        f"**Instance:** {bundle['instance_label']}  ·  "
+        f"**Scenario:** {bundle['scenario']}  ·  "
+        f"**Decoder:** {bundle['decoder']}  ·  "
+        f"**Fitness:** `{fitness}`"
+    )
     if schedule.unserved:
         st.error("Jadwal belum lengkap. Order berikut tidak berhasil ditempatkan: " + ", ".join(schedule.unserved))
     elif bundle["validation"] and bundle["validation"].get("feasible"):
@@ -495,33 +603,35 @@ def render_results() -> None:
         if history.empty:
             st.info("History konvergensi tidak tersedia.")
         else:
+            step_col = "iteration" if "iteration" in history.columns else "generation"
+            step_label = "Iterasi" if step_col == "iteration" else "Generasi"
             left, right = st.columns(2)
             with left:
                 st.subheader("Jumlah kendaraan terbaik")
-                fig1 = px.line(history, x="generation", y="best_F1", markers=True)
+                fig1 = px.line(history, x=step_col, y="best_F1", markers=True)
                 fig1.update_traces(line_color="#24796F", marker_color="#24796F")
                 fig1.update_layout(
-                    xaxis_title="Generasi", yaxis_title="Kendaraan", height=310,
+                    xaxis_title=step_label, yaxis_title="Kendaraan", height=310,
                     paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#FFFFFF",
                     margin=dict(l=10, r=10, t=20, b=10),
                 )
                 st.plotly_chart(fig1, width="stretch")
             with right:
                 st.subheader("Active span terbaik")
-                fig2 = px.line(history, x="generation", y="best_F2", markers=True)
+                fig2 = px.line(history, x=step_col, y="best_F2", markers=True)
                 fig2.update_traces(line_color="#D99A4E", marker_color="#D99A4E")
                 fig2.update_layout(
-                    xaxis_title="Generasi", yaxis_title="Active span (menit)", height=310,
+                    xaxis_title=step_label, yaxis_title="Active span (menit)", height=310,
                     paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#FFFFFF",
                     margin=dict(l=10, r=10, t=20, b=10),
                 )
                 st.plotly_chart(fig2, width="stretch")
             if "feasible_ratio" in history.columns:
                 st.subheader("Proporsi populasi feasible")
-                fig3 = px.line(history, x="generation", y="feasible_ratio", markers=True)
+                fig3 = px.line(history, x=step_col, y="feasible_ratio", markers=True)
                 fig3.update_traces(line_color="#6C8290")
                 fig3.update_layout(
-                    xaxis_title="Generasi", yaxis_title="Proporsi feasible", yaxis_range=[0, 1], height=270,
+                    xaxis_title=step_label, yaxis_title="Proporsi feasible", yaxis_range=[0, 1], height=270,
                     paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#FFFFFF",
                     margin=dict(l=10, r=10, t=20, b=10),
                 )
@@ -541,16 +651,13 @@ def render_results() -> None:
             file_name="run_summary.json",
             mime="application/json",
         )
-        comparison_columns = [
-            "algorithm", "instance", "scenario", "decoder", "run", "seed",
-            "unserved_orders", "vehicles_used", "active_span_min", "runtime_sec",
-            "fitness_evaluations", "generations_run", "feasible",
-        ]
+        algo_code = str(bundle.get("algorithm", "GA"))
+        comparison_columns = list(COMPARISON_COLUMNS)
         comparison_export = pd.DataFrame(bundle["run_summaries"])[comparison_columns]
         st.download_button(
-            "⬇  Unduh GA comparison_runs.csv",
+            f"⬇  Unduh {algo_code} comparison_runs.csv",
             data=comparison_export.to_csv(index=False).encode("utf-8"),
-            file_name="ga_comparison_runs.csv",
+            file_name=f"{algo_code.lower()}_comparison_runs.csv",
             mime="text/csv",
         )
 
@@ -658,14 +765,20 @@ def _comparison_template_bytes() -> bytes:
     return (pd.DataFrame(columns=columns).to_csv(index=False)).encode("utf-8")
 
 
-def render_comparison(instance_label: str, instance_path: str) -> None:
+def _repo_comparison_path(instance, decoder: str, algorithm: str) -> Path:
+    scenario = str(instance.config.get("scenario", "S0")).lower()
+    folder = "dgwo" if algorithm.upper() == "DGWO" else "ga"
+    return ROOT / "results" / folder / f"{instance.name}_{scenario}_{decoder}.csv"
+
+
+def render_comparison(instance, instance_label: str, instance_path: str, decoder: str) -> None:
     page_header(
         "ALGORITHM EVALUATION",
         "Perbandingan GA vs DGWO",
         "Bandingkan dua algoritma standalone pada instance, objective, constraint, dan decoder yang sama.",
     )
     st.info(
-        "DGWO belum tersedia pada versi dashboard ini. Kamu bisa menyiapkan format hasil eksperimen sekarang; angka DGWO baru akan ditampilkan setelah implementasi dan eksperimennya benar-benar dijalankan."
+        "GA dan DGWO sudah terintegrasi penuh. Data dapat berasal dari hasil run langsung pada sesi ini, file hasil tersimpan di repository (jika tersedia), atau file CSV yang diunggah."
     )
 
     st.subheader("Protokol perbandingan")
@@ -711,30 +824,56 @@ def render_comparison(instance_label: str, instance_path: str) -> None:
             """
         )
 
-    latest_ga = st.session_state.get("last_optimization")
+    latest_ga = st.session_state.get("last_ga_optimization")
+    latest_dgwo = st.session_state.get("last_dgwo_optimization")
     matching_ga = bool(latest_ga and latest_ga.get("instance_path") == instance_path)
-    use_session_ga = False
-    if matching_ga:
-        use_session_ga = st.checkbox(
-            "Gunakan hasil GA terakhir dari sesi ini",
-            value=True,
-            key="comparison_use_session_ga",
-            help="Hasil GA harus berasal dari instance yang sedang dipilih pada sidebar.",
-        )
+    matching_dgwo = bool(latest_dgwo and latest_dgwo.get("instance_path") == instance_path)
+    repo_ga_path = _repo_comparison_path(instance, decoder, "GA")
+    repo_dgwo_path = _repo_comparison_path(instance, decoder, "DGWO")
 
     col_ga, col_gwo = st.columns(2)
     with col_ga:
+        use_session_ga = False
+        if matching_ga:
+            use_session_ga = st.checkbox(
+                "Gunakan hasil GA terakhir dari sesi ini",
+                value=True,
+                key="comparison_use_session_ga",
+                help="Hasil GA harus berasal dari instance yang sedang dipilih pada sidebar.",
+            )
+        use_repo_ga = False
+        if repo_ga_path.is_file():
+            use_repo_ga = st.checkbox(
+                f"Gunakan hasil GA repository ({repo_ga_path.name})",
+                value=not use_session_ga,
+                key="comparison_use_repo_ga",
+            )
         ga_upload = st.file_uploader(
             "Upload GA comparison_runs.csv (opsional)",
             type=["csv"],
             key="comparison_ga_upload",
         )
     with col_gwo:
+        use_session_dgwo = False
+        if matching_dgwo:
+            use_session_dgwo = st.checkbox(
+                "Gunakan hasil DGWO terakhir dari sesi ini",
+                value=True,
+                key="comparison_use_session_dgwo",
+                help="Hasil DGWO harus berasal dari instance yang sedang dipilih pada sidebar.",
+            )
+        use_repo_dgwo = False
+        if repo_dgwo_path.is_file():
+            use_repo_dgwo = st.checkbox(
+                f"Gunakan hasil DGWO repository ({repo_dgwo_path.name})",
+                value=not use_session_dgwo,
+                key="comparison_use_repo_dgwo",
+            )
         gwo_upload = st.file_uploader(
-            "Upload DGWO comparison_runs.csv",
+            "Upload DGWO comparison_runs.csv (opsional)",
             type=["csv"],
             key="comparison_gwo_upload",
-            help="Gunakan skema kolom pada template di atas setelah eksperimen DGWO tersedia.",
+            help="Kosongkan untuk memakai hasil sesi ini atau file repository yang tersedia.",
         )
 
     ga_frame = None
@@ -753,12 +892,29 @@ def render_comparison(instance_label: str, instance_path: str) -> None:
             )
         except Exception as exc:
             errors.append(f"Hasil GA sesi ini: {type(exc).__name__}: {exc}")
+    elif use_repo_ga and repo_ga_path.is_file():
+        try:
+            ga_frame = _prepare_comparison_frame(pd.read_csv(repo_ga_path), "GA")
+        except Exception as exc:
+            errors.append(f"File repository GA: {type(exc).__name__}: {exc}")
 
     if gwo_upload is not None:
         try:
             gwo_frame = _prepare_comparison_frame(pd.read_csv(gwo_upload), "DGWO")
         except Exception as exc:
             errors.append(f"File DGWO: {type(exc).__name__}: {exc}")
+    elif use_session_dgwo and matching_dgwo:
+        try:
+            gwo_frame = _prepare_comparison_frame(
+                pd.DataFrame(latest_dgwo["run_summaries"]), "DGWO"
+            )
+        except Exception as exc:
+            errors.append(f"Hasil DGWO sesi ini: {type(exc).__name__}: {exc}")
+    elif use_repo_dgwo and repo_dgwo_path.is_file():
+        try:
+            gwo_frame = _prepare_comparison_frame(pd.read_csv(repo_dgwo_path), "DGWO")
+        except Exception as exc:
+            errors.append(f"File repository DGWO: {type(exc).__name__}: {exc}")
 
     for message in errors:
         st.error(message)
@@ -769,14 +925,14 @@ def render_comparison(instance_label: str, instance_path: str) -> None:
         )
     if gwo_frame is None:
         st.warning(
-            "Hasil DGWO belum diunggah. Bagian perbandingan akan aktif setelah modul GWO dan eksperimennya tersedia."
+            "Hasil DGWO untuk instance yang dipilih belum tersedia. Jalankan DGWO pada halaman Jalankan Optimasi atau upload CSV hasil DGWO."
         )
 
     if ga_frame is None or gwo_frame is None:
         st.subheader("Status data eksperimen")
         status_rows = [
             {"Algoritma": "GA", "Status": "Tersedia" if ga_frame is not None else "Menunggu hasil", "Jumlah run": 0 if ga_frame is None else len(ga_frame)},
-            {"Algoritma": "DGWO", "Status": "Tersedia" if gwo_frame is not None else "Menunggu implementasi/hasil", "Jumlah run": 0 if gwo_frame is None else len(gwo_frame)},
+            {"Algoritma": "DGWO", "Status": "Tersedia" if gwo_frame is not None else "Menunggu hasil", "Jumlah run": 0 if gwo_frame is None else len(gwo_frame)},
         ]
         st.dataframe(pd.DataFrame(status_rows), width="stretch", hide_index=True)
         return
@@ -823,20 +979,24 @@ def render_comparison(instance_label: str, instance_path: str) -> None:
     summary = pd.DataFrame(summary_rows)
     st.dataframe(summary.round(3), width="stretch", hide_index=True)
 
+    feasible_combined = combined[combined["feasible"]]
     chart_left, chart_right = st.columns(2)
     with chart_left:
         st.subheader("Jumlah kendaraan per run")
-        fig_vehicles = px.strip(
-            combined[combined["feasible"]],
-            x="algorithm", y="vehicles_used", color="algorithm",
-            color_discrete_map={"GA": "#176B66", "DGWO": "#E5A45B"},
-            hover_data=["run", "seed", "active_span_min"],
-        )
-        fig_vehicles.update_layout(
-            height=330, showlegend=False, xaxis_title="Algoritma", yaxis_title="Kendaraan",
-            paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#FFFFFF",
-        )
-        st.plotly_chart(fig_vehicles, width="stretch")
+        if feasible_combined.empty:
+            st.warning("Belum ada run feasible dari kedua algoritma.")
+        else:
+            fig_vehicles = px.strip(
+                feasible_combined,
+                x="algorithm", y="vehicles_used", color="algorithm",
+                color_discrete_map={"GA": "#176B66", "DGWO": "#E5A45B"},
+                hover_data=["run", "seed", "active_span_min"],
+            )
+            fig_vehicles.update_layout(
+                height=330, showlegend=False, xaxis_title="Algoritma", yaxis_title="Kendaraan",
+                paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="#FFFFFF",
+            )
+            st.plotly_chart(fig_vehicles, width="stretch")
     with chart_right:
         st.subheader("Runtime per run")
         fig_runtime = px.box(
@@ -851,7 +1011,6 @@ def render_comparison(instance_label: str, instance_path: str) -> None:
         st.plotly_chart(fig_runtime, width="stretch")
 
     st.subheader("Active span pada solusi feasible")
-    feasible_combined = combined[combined["feasible"]]
     if feasible_combined.empty:
         st.warning("Belum ada run feasible dari kedua algoritma.")
     else:
@@ -910,20 +1069,41 @@ def main() -> None:
         st.exception(exc)
         st.stop()
 
-    st.sidebar.markdown("### Pengaturan Genetic Algorithm")
+    st.sidebar.markdown("### Pengaturan algoritma")
+    algorithm = st.sidebar.selectbox("Algoritma optimasi", ["GA", "DGWO"], index=0)
     decoder = st.sidebar.selectbox("Schedule decoder", ["append", "insertion"], index=0)
-    population_size = st.sidebar.number_input("Population size", min_value=4, max_value=500, value=30, step=5)
-    generations = st.sidebar.number_input("Generations", min_value=0, max_value=2000, value=40, step=10)
-    tournament_size = st.sidebar.number_input("Tournament size", min_value=1, max_value=20, value=3, step=1)
-    crossover_probability = st.sidebar.slider("Crossover probability", 0.0, 1.0, 0.9, 0.05)
-    mutation_probability = st.sidebar.slider("Mutation probability", 0.0, 1.0, 0.1, 0.05)
-    elitism = st.sidebar.number_input("Elitism", min_value=0, max_value=50, value=2, step=1)
-    patience = st.sidebar.number_input("Early stopping patience", min_value=0, max_value=500, value=20, step=5)
+
+    if algorithm == "DGWO":
+        pack_size = st.sidebar.number_input("Pack size", min_value=4, max_value=500, value=30, step=5)
+        iterations = st.sidebar.number_input("Iterations", min_value=0, max_value=2000, value=40, step=10)
+        a_start = st.sidebar.slider("a_start (eksplorasi awal)", 0.5, 4.0, 2.0, 0.1)
+        use_heuristic_seeds = st.sidebar.checkbox("Gunakan heuristic seeding", value=True)
+        patience = st.sidebar.number_input("Early stopping patience", min_value=0, max_value=500, value=20, step=5)
+        population_size = 30
+        generations = 40
+        tournament_size = 3
+        crossover_probability = 0.9
+        mutation_probability = 0.1
+        elitism = 2
+    else:
+        population_size = st.sidebar.number_input("Population size", min_value=4, max_value=500, value=30, step=5)
+        generations = st.sidebar.number_input("Generations", min_value=0, max_value=2000, value=40, step=10)
+        tournament_size = st.sidebar.number_input("Tournament size", min_value=1, max_value=20, value=3, step=1)
+        crossover_probability = st.sidebar.slider("Crossover probability", 0.0, 1.0, 0.9, 0.05)
+        mutation_probability = st.sidebar.slider("Mutation probability", 0.0, 1.0, 0.1, 0.05)
+        elitism = st.sidebar.number_input("Elitism", min_value=0, max_value=50, value=2, step=1)
+        patience = st.sidebar.number_input("Early stopping patience", min_value=0, max_value=500, value=20, step=5)
+        pack_size = 30
+        iterations = 40
+        a_start = 2.0
+        use_heuristic_seeds = True
+
     runs = st.sidebar.number_input("Independent runs", min_value=1, max_value=30, value=1, step=1)
     seed = st.sidebar.number_input("Seed awal", min_value=0, max_value=2_000_000_000, value=42, step=1)
     st.sidebar.caption("Untuk percobaan pertama gunakan Tiny + append + 1 run. Naikkan skala setelah alur berhasil.")
 
     controls = {
+        "algorithm": algorithm,
         "decoder": decoder,
         "population_size": int(population_size),
         "generations": int(generations),
@@ -931,6 +1111,10 @@ def main() -> None:
         "crossover_probability": float(crossover_probability),
         "mutation_probability": float(mutation_probability),
         "elitism": int(elitism),
+        "pack_size": int(pack_size),
+        "iterations": int(iterations),
+        "a_start": float(a_start),
+        "use_heuristic_seeds": bool(use_heuristic_seeds),
         "patience": int(patience),
         "runs": int(runs),
         "seed": int(seed),
@@ -945,7 +1129,7 @@ def main() -> None:
     elif page == "Visualisasi Rute":
         render_route_view()
     elif page == "Perbandingan GA vs DGWO":
-        render_comparison(instance_label, relative_path)
+        render_comparison(instance, instance_label, relative_path, decoder)
 
     st.markdown("---")
     st.caption("Port Queue Optimizer · Final Project Kecerdasan Komputasional · ITS")
