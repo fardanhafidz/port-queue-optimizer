@@ -83,7 +83,7 @@ port-queue-optimizer/
 | S0 | [Estimasi waktu tanpa delay](preprocessing/hasil_preprocessing/travel_data.csv) | [Tiny](synthetic/instances/tiny/) dan [baseline](synthetic/instances/baseline_100/) |
 | TL1 | [Waktu dan delay pada 422 node sinyal OSM](preprocessing/hasil_preprocessing/traffic_refined/travel_data.csv) | [Tiny](synthetic/instances/traffic_refined/tiny/) dan [baseline](synthetic/instances/traffic_refined/baseline_100/) |
 
-Dijkstra menghitung rute dan durasi sebelum algoritma optimasi dijalankan.. Untuk mengikuti skenario TL1, jalankan notebook OSM lalu notebook synthetic. Kedua notebook membaca S0 yang tersimpan dengan pengaturan awal. Perbandingan sensitivitas dan validasi jadwal tersimpan di [hasil OSM](preprocessing/hasil_preprocessing/traffic_refined/comparison.csv) dan [hasil synthetic](synthetic/instances/traffic_refined/validation.json).
+Dijkstra menghitung rute dan durasi sebelum algoritma optimasi dijalankan. Untuk mengikuti skenario TL1, jalankan notebook OSM lalu notebook synthetic. Kedua notebook membaca S0 yang tersimpan dengan pengaturan awal. Perbandingan sensitivitas dan validasi jadwal tersimpan di [hasil OSM](preprocessing/hasil_preprocessing/traffic_refined/comparison.csv) dan [hasil synthetic](synthetic/instances/traffic_refined/validation.json).
 
 ```powershell
 python -m scheduler.cli --instance synthetic/instances/traffic_refined/tiny --population 20 --generations 10 --decoder insertion --seed 7 --animate
