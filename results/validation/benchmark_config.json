@@ -1,0 +1,34 @@
+{
+  "ga": {
+    "population_size": 16,
+    "generations": 12,
+    "tournament_size": 3,
+    "crossover_probability": 0.9,
+    "mutation_probability": 0.1,
+    "elitism": 2,
+    "patience": 0,
+    "mutation_swaps": 1
+  },
+  "max_runtime_sec": 30,
+  "backend": "native",
+  "algorithm_seeds": [
+    7,
+    21,
+    42,
+    123,
+    2026
+  ],
+  "python": "3.13.3",
+  "os": "Windows-11-10.0.26300-SP0",
+  "source_sha256": {
+    "scheduler/ga.py": "aaf7ae9dc96e832f3cbbe0fc21b958779f91b4639da31736449504ec24c7cb04",
+    "scheduler/decoder.py": "80829a051f452e6a149a2f95f3e72efb9a87ee379c9fa5a72b82400fc1ef609a",
+    "scheduler/benchmark_decoder.c": "b7c4da1509ca70346a4c281595fee5c12f73413e45d2b8cf0ff92a04b0a8fdef",
+    "scheduler/benchmark.py": "333368db733ff3d5daff65747b7dc6863316ac76f853d0e0d7eeaf203225a71f",
+    "scheduler/data.py": "25e8c4b374ea11983118f0632514ea3c2165920d73405d70dbb9e2ab80270f18",
+    "scheduler/native_decoder.py": "a349b0bda4f0575b4bc351ff12528285f709157c3810e867d1217d076dc7eeba",
+    "synthetic/benchmark_instances.py": "8cab7952bcc0a51c46349dd1b547203cfe5a25c9558eb32edc17ef863b14d0b9",
+    "synthetic/validate_instance.py": "1f456172986f2b84991498e3c154306bc5911c12f13be5feeb6ee5a2e188be26"
+  },
+  "manifest_sha256": "861060169a5c525af92af70e3f83dd0cb5e5615bc3b941bf029802457982aab8"
+}

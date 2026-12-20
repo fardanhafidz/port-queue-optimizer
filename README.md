@@ -1,5 +1,7 @@
 # port-queue-optimizer
 
+Eksperimen TL1 hingga 1.000 order tersedia di [notebook benchmark](experiments/benchmark.ipynb). Protokol, hasil, dan interpretasi ada di [metodologi benchmark](results/reports/experimental_methodology.md) dan [laporan eksperimen](results/reports/final_experiment_report.md).
+
 Proyek ini mengembangkan simulasi penjadwalan truk
 kontainer dari Pelabuhan Tanjung Perak, Surabaya,
 menggunakan pendekatan optimasi berbasis metaheuristik.

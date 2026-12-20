@@ -1,0 +1,21 @@
+         7905747 function calls (7905707 primitive calls) in 5.432 seconds
+
+   Ordered by: internal time
+   List reduced from 288 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   647915    4.150    0.000    4.978    0.000 decoder.py:39(_evaluate_sequence)
+  5134476    0.534    0.000    0.534    0.000 {built-in method builtins.max}
+        1    0.475    0.475    5.468    5.468 decoder.py:167(_insertion_core)
+  1987166    0.255    0.000    0.255    0.000 {method 'append' of 'list' objects}
+134525/134493    0.014    0.000    0.014    0.000 {built-in method builtins.len}
+        1    0.000    0.000    0.000    0.000 construction.py:856(_list_to_arrays)
+        5    0.000    0.000    0.001    0.000 construction.py:1032(convert)
+        3    0.000    0.000    0.000    0.000 string_arrow.py:233(_from_sequence)
+        1    0.000    0.000    0.004    0.004 decoder.py:245(_to_schedule)
+        1    0.000    0.000    0.000    0.000 array.py:2044(factorize)
+        8    0.000    0.000    0.000    0.000 construction.py:580(sanitize_array)
+        1    0.000    0.000    0.001    0.001 sorting.py:308(lexsort_indexer)
+  382/374    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+        1    0.000    0.000    5.472    5.472 decoder.py:293(decode_insertion)
+        2    0.000    0.000    0.000    0.000 string_arrow.py:378(astype)

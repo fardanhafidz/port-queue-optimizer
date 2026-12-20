@@ -1,0 +1,30 @@
+{
+  "planning_horizon_min": 540,
+  "loading_min": 15,
+  "service_min": 15,
+  "return_handling_min": 10,
+  "time_window_width_min": 60,
+  "time_window_coverage": 0.75,
+  "random_idle_cap_min": 10,
+  "fleet_strategy": "workload lower bound, LPT feasibility, one spare",
+  "customer_sampling": "uniform with replacement",
+  "depot_node": 6794875720,
+  "scenario": "TL1",
+  "routing_weight": "travel_time_adjusted",
+  "travel_data_path": "preprocessing/hasil_preprocessing/traffic_refined/travel_data.csv",
+  "road_graph_path": "preprocessing/hasil_preprocessing/traffic_refined/road_network_traffic_light.graphml.gz",
+  "traffic_light_enabled": true,
+  "sources": {
+    "travel_data_sha256": "64a53bea7cfb0b70124ae1684bf368307207f3b22844bfea874d6420ec3b1834",
+    "parameters_sha256": "72a8426e01a91406c2cb67948f8bd0b89c10ef8a4ee8df923cd7a5b4b25766a5"
+  },
+  "time_unit": "minute",
+  "instance_id": "large_750_seed_2026",
+  "dataset_seed": 2026,
+  "seed": 2026,
+  "n_orders": 750,
+  "difficulty": "D3",
+  "fleet_lower_bound": 126,
+  "reference_fleet_usage": 131,
+  "vehicles_available": 132
+}
