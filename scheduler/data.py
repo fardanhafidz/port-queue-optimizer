@@ -161,7 +161,7 @@ def load_instance(
     instance_path: str | Path,
     travel_path: str | Path | None = None,
 ) -> Instance:
-    """Load one ``orders.csv`` / ``vehicles.csv`` / ``scenario_config.json`` set."""
+    """Load the order, vehicle, and configuration files for an instance."""
     path = Path(instance_path)
     if not path.is_absolute():
         path = (Path.cwd() / path).resolve()
@@ -170,7 +170,10 @@ def load_instance(
 
     orders = pd.read_csv(path / "orders.csv")
     vehicles = pd.read_csv(path / "vehicles.csv")
-    config = json.loads((path / "scenario_config.json").read_text(encoding="utf-8"))
+    config_path = path / "instance_config.json"
+    if not config_path.is_file():
+        config_path = path / "scenario_config.json"
+    config = json.loads(config_path.read_text(encoding="utf-8"))
     expected_path, _, _ = routing_artifacts(config)
     travel_path = expected_path if travel_path is None else Path(travel_path)
     expected_hash = config.get("sources", {}).get("travel_data_sha256")

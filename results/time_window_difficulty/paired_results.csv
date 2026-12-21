@@ -1,0 +1,501 @@
+scope,instance_id,n_orders,difficulty,dataset_seed,algorithm_seed,decoder,selected_algorithm,feasible,feasible_greedy,unserved_orders,unserved_orders_greedy,vehicles_used,vehicles_used_greedy,fleet_difference,active_difference_min,runtime_sec,runtime_sec_greedy,outcome
+same_decoder,large_1000_seed_42,1000,D3,42,7.0,append,Greedy Earliest,False,False,27,27,175,175,,,0.13489299999992,0.027721699999801785,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,21.0,append,Greedy Earliest,False,False,27,27,175,175,,,0.14128549999986717,0.027721699999801785,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,42.0,append,Greedy Earliest,False,False,23,27,175,175,,,0.1438425000001189,0.027721699999801785,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,123.0,append,Greedy Earliest,False,False,20,27,175,175,,,0.1337373999999727,0.027721699999801785,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,2026.0,append,Greedy Earliest,False,False,25,27,175,175,,,0.13553079999974216,0.027721699999801785,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,7.0,insertion,Greedy Least slack,False,False,1,2,175,175,,,0.648885799999789,0.052470500000254106,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,21.0,insertion,Greedy Least slack,False,False,2,2,175,175,,,0.6975376000000324,0.052470500000254106,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,42.0,insertion,Greedy Least slack,True,False,0,2,175,175,,,0.6665281999999024,0.052470500000254106,GA feasible only
+same_decoder,large_1000_seed_42,1000,D3,42,123.0,insertion,Greedy Least slack,False,False,2,2,175,175,,,0.6773333999999522,0.052470500000254106,Both infeasible
+same_decoder,large_1000_seed_42,1000,D3,42,2026.0,insertion,Greedy Least slack,True,False,0,2,175,175,,,0.685995400000138,0.052470500000254106,GA feasible only
+same_decoder,large_1000_seed_123,1000,D3,123,7.0,append,Greedy Earliest,False,False,10,10,180,180,,,0.13952059999974153,0.026211899999907473,Both infeasible
+same_decoder,large_1000_seed_123,1000,D3,123,21.0,append,Greedy Earliest,False,False,10,10,180,180,,,0.14591100000006918,0.026211899999907473,Both infeasible
+same_decoder,large_1000_seed_123,1000,D3,123,42.0,append,Greedy Earliest,False,False,5,10,180,180,,,0.14858300000014424,0.026211899999907473,Both infeasible
+same_decoder,large_1000_seed_123,1000,D3,123,123.0,append,Greedy Earliest,False,False,9,10,180,180,,,0.15401769999971293,0.026211899999907473,Both infeasible
+same_decoder,large_1000_seed_123,1000,D3,123,2026.0,append,Greedy Earliest,False,False,9,10,180,180,,,0.15062870000019757,0.026211899999907473,Both infeasible
+same_decoder,large_1000_seed_123,1000,D3,123,7.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7682918999998947,0.0543427999996311,Tie
+same_decoder,large_1000_seed_123,1000,D3,123,21.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-278.06034584899317,0.8853509000000486,0.0543427999996311,GA lower active time
+same_decoder,large_1000_seed_123,1000,D3,123,42.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-313.0344794590055,0.7028636999998525,0.0543427999996311,GA lower active time
+same_decoder,large_1000_seed_123,1000,D3,123,123.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7280036000001928,0.0543427999996311,Tie
+same_decoder,large_1000_seed_123,1000,D3,123,2026.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-311.9623271219898,0.6890889999999672,0.0543427999996311,GA lower active time
+same_decoder,large_1000_seed_456,1000,D3,456,7.0,append,Greedy Earliest,False,False,18,21,174,174,,,0.16742370000019946,0.027495600000293052,Both infeasible
+same_decoder,large_1000_seed_456,1000,D3,456,21.0,append,Greedy Earliest,False,False,21,21,174,174,,,0.13935470000023997,0.027495600000293052,Both infeasible
+same_decoder,large_1000_seed_456,1000,D3,456,42.0,append,Greedy Earliest,False,False,15,21,174,174,,,0.14192140000022846,0.027495600000293052,Both infeasible
+same_decoder,large_1000_seed_456,1000,D3,456,123.0,append,Greedy Earliest,False,False,16,21,174,174,,,0.14131489999999758,0.027495600000293052,Both infeasible
+same_decoder,large_1000_seed_456,1000,D3,456,2026.0,append,Greedy Earliest,False,False,20,21,174,174,,,0.13950470000008863,0.027495600000293052,Both infeasible
+same_decoder,large_1000_seed_456,1000,D3,456,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.6625533999999789,0.052658700000392855,Tie
+same_decoder,large_1000_seed_456,1000,D3,456,21.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-34.15101315599168,0.7271445999999742,0.052658700000392855,GA fewer trucks
+same_decoder,large_1000_seed_456,1000,D3,456,42.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-163.23059756599832,0.7225766999999905,0.052658700000392855,GA fewer trucks
+same_decoder,large_1000_seed_456,1000,D3,456,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-64.71583908199682,0.7886318999999276,0.052658700000392855,GA lower active time
+same_decoder,large_1000_seed_456,1000,D3,456,2026.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-95.31594059898634,0.729913900000156,0.052658700000392855,GA fewer trucks
+same_decoder,large_1000_seed_789,1000,D3,789,7.0,append,Greedy Earliest,False,False,17,23,175,175,,,0.20416310000018711,0.028705400000035297,Both infeasible
+same_decoder,large_1000_seed_789,1000,D3,789,21.0,append,Greedy Earliest,False,False,22,23,175,175,,,0.1401887000001807,0.028705400000035297,Both infeasible
+same_decoder,large_1000_seed_789,1000,D3,789,42.0,append,Greedy Earliest,False,False,14,23,175,175,,,0.14045579999992697,0.028705400000035297,Both infeasible
+same_decoder,large_1000_seed_789,1000,D3,789,123.0,append,Greedy Earliest,False,False,4,23,175,175,,,0.13617180000028384,0.028705400000035297,Both infeasible
+same_decoder,large_1000_seed_789,1000,D3,789,2026.0,append,Greedy Earliest,False,False,23,23,175,175,,,0.14220930000010412,0.028705400000035297,Both infeasible
+same_decoder,large_1000_seed_789,1000,D3,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.7057141000000229,0.050203700000110985,Tie
+same_decoder,large_1000_seed_789,1000,D3,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-115.32885420098319,0.7396195000001171,0.050203700000110985,GA lower active time
+same_decoder,large_1000_seed_789,1000,D3,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-303.00854013599746,0.7467749000002186,0.050203700000110985,GA lower active time
+same_decoder,large_1000_seed_789,1000,D3,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-296.0617737380089,0.7401469000001271,0.050203700000110985,GA lower active time
+same_decoder,large_1000_seed_789,1000,D3,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.7276745999997729,0.050203700000110985,Tie
+same_decoder,large_1000_seed_2026,1000,D3,2026,7.0,append,Greedy Earliest,False,False,39,40,176,176,,,0.14028220000000147,0.02805590000025404,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,21.0,append,Greedy Earliest,False,False,40,40,176,176,,,0.13957730000038282,0.02805590000025404,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,42.0,append,Greedy Earliest,False,False,29,40,176,176,,,0.1379111000001103,0.02805590000025404,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,123.0,append,Greedy Earliest,False,False,37,40,176,176,,,0.13786919999984093,0.02805590000025404,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,2026.0,append,Greedy Earliest,False,False,38,40,176,176,,,0.13919339999984004,0.02805590000025404,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,7.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.5896422000000712,0.05043629999954646,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,21.0,insertion,Greedy Least slack,False,False,2,3,176,176,,,0.7049943000001804,0.05043629999954646,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,42.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.6580842000003031,0.05043629999954646,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,123.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.7031349999997474,0.05043629999954646,Both infeasible
+same_decoder,large_1000_seed_2026,1000,D3,2026,2026.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.6822188999999526,0.05043629999954646,Both infeasible
+same_decoder,large_1000_seed_42_D1,1000,D1,42,7.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.11876000000029308,0.028320800000074087,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,21.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.12140670000007958,0.028320800000074087,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,42.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.11957930000016859,0.028320800000074087,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,123.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.11232490000020334,0.028320800000074087,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,2026.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.11811150000039561,0.028320800000074087,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,7.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.15357270000004064,0.030151699999350967,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,21.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.15986279999970066,0.030151699999350967,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,42.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.15764760000001843,0.030151699999350967,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,123.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.1580554000001939,0.030151699999350967,Tie
+same_decoder,large_1000_seed_42_D1,1000,D1,42,2026.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,-1.4551915228366852e-11,0.16358480000008058,0.030151699999350967,Tie
+same_decoder,large_1000_seed_42_D2,1000,D2,42,7.0,append,Greedy Earliest,False,False,37,37,175,175,,,0.12419180000006236,0.028495600000042032,Both infeasible
+same_decoder,large_1000_seed_42_D2,1000,D2,42,21.0,append,Greedy Earliest,False,False,37,37,175,175,,,0.12630220000028203,0.028495600000042032,Both infeasible
+same_decoder,large_1000_seed_42_D2,1000,D2,42,42.0,append,Greedy Earliest,False,False,34,37,175,175,,,0.12765019999960714,0.028495600000042032,Both infeasible
+same_decoder,large_1000_seed_42_D2,1000,D2,42,123.0,append,Greedy Earliest,False,False,37,37,175,175,,,0.12411939999992683,0.028495600000042032,Both infeasible
+same_decoder,large_1000_seed_42_D2,1000,D2,42,2026.0,append,Greedy Earliest,False,False,37,37,175,175,,,0.12615599999980986,0.028495600000042032,Both infeasible
+same_decoder,large_1000_seed_42_D2,1000,D2,42,7.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.29594719999977315,0.03959889999987354,Tie
+same_decoder,large_1000_seed_42_D2,1000,D2,42,21.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-1.4551915228366852e-11,0.37396269999999276,0.03959889999987354,Tie
+same_decoder,large_1000_seed_42_D2,1000,D2,42,42.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.34538019999990865,0.03959889999987354,Tie
+same_decoder,large_1000_seed_42_D2,1000,D2,42,123.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.39236860000028173,0.03959889999987354,Tie
+same_decoder,large_1000_seed_42_D2,1000,D2,42,2026.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-102.12534693500493,0.4176223999998001,0.03959889999987354,GA lower active time
+same_decoder,large_1000_seed_42_D4,1000,D4,42,7.0,append,Greedy Earliest,False,False,21,21,175,175,,,0.14734499999985928,0.02929229999972449,Both infeasible
+same_decoder,large_1000_seed_42_D4,1000,D4,42,21.0,append,Greedy Earliest,False,False,20,21,175,175,,,0.15119689999983166,0.02929229999972449,Both infeasible
+same_decoder,large_1000_seed_42_D4,1000,D4,42,42.0,append,Greedy Earliest,False,False,15,21,175,175,,,0.21769859999994878,0.02929229999972449,Both infeasible
+same_decoder,large_1000_seed_42_D4,1000,D4,42,123.0,append,Greedy Earliest,False,False,16,21,175,175,,,0.16038959999968938,0.02929229999972449,Both infeasible
+same_decoder,large_1000_seed_42_D4,1000,D4,42,2026.0,append,Greedy Earliest,False,False,21,21,175,175,,,0.15208919999986392,0.02929229999972449,Both infeasible
+same_decoder,large_1000_seed_42_D4,1000,D4,42,7.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.6658148999999867,0.05188069999940126,Tie
+same_decoder,large_1000_seed_42_D4,1000,D4,42,21.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-11.331172696009162,0.8851213999996617,0.05188069999940126,GA lower active time
+same_decoder,large_1000_seed_42_D4,1000,D4,42,42.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-27.708443848008756,0.7574374000000716,0.05188069999940126,GA lower active time
+same_decoder,large_1000_seed_42_D4,1000,D4,42,123.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.8354094999999688,0.05188069999940126,Tie
+same_decoder,large_1000_seed_42_D4,1000,D4,42,2026.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-36.16187428998819,0.803673599999911,0.05188069999940126,GA lower active time
+same_decoder,large_1000_seed_42_D5,1000,D5,42,7.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.16858449999972436,0.028752499999427528,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,21.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14452540000002045,0.028752499999427528,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,42.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14398119999987102,0.028752499999427528,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,123.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14896390000012616,0.028752499999427528,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,2026.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14606030000004466,0.028752499999427528,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,7.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9288821000000098,0.060434900000473135,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,21.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9509253999999601,0.060434900000473135,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,42.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,1.0512128999998822,0.060434900000473135,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,123.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9807865000002494,0.060434900000473135,Tie
+same_decoder,large_1000_seed_42_D5,1000,D5,42,2026.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9843914999996741,0.060434900000473135,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,7.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.13398499999993874,0.02621339999996053,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,21.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.11795019999999568,0.02621339999996053,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,42.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.11866620000000694,0.02621339999996053,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,123.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.11032060000025012,0.02621339999996053,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,2026.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.1154593000001114,0.02621339999996053,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,7.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.1584416999999121,0.03076340000052369,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,21.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.17142890000013722,0.03076340000052369,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,42.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.17462109999996756,0.03076340000052369,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,123.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.1493046000000504,0.03076340000052369,Tie
+same_decoder,large_1000_seed_123_D1,1000,D1,123,2026.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.16604529999995066,0.03076340000052369,Tie
+same_decoder,large_1000_seed_123_D2,1000,D2,123,7.0,append,Greedy Earliest,False,False,34,34,180,180,,,0.1278164000000288,0.030646700000488636,Both infeasible
+same_decoder,large_1000_seed_123_D2,1000,D2,123,21.0,append,Greedy Earliest,False,False,34,34,180,180,,,0.1313074000004235,0.030646700000488636,Both infeasible
+same_decoder,large_1000_seed_123_D2,1000,D2,123,42.0,append,Greedy Earliest,False,False,31,34,180,180,,,0.12779440000031173,0.030646700000488636,Both infeasible
+same_decoder,large_1000_seed_123_D2,1000,D2,123,123.0,append,Greedy Earliest,False,False,34,34,180,180,,,0.1323259999999209,0.030646700000488636,Both infeasible
+same_decoder,large_1000_seed_123_D2,1000,D2,123,2026.0,append,Greedy Earliest,False,False,34,34,180,180,,,0.12946550000015122,0.030646700000488636,Both infeasible
+same_decoder,large_1000_seed_123_D2,1000,D2,123,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.29708350000009887,0.042299399999592424,Tie
+same_decoder,large_1000_seed_123_D2,1000,D2,123,21.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-13.878456024991465,0.3440752999999859,0.042299399999592424,GA lower active time
+same_decoder,large_1000_seed_123_D2,1000,D2,123,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.31273079999982656,0.042299399999592424,Tie
+same_decoder,large_1000_seed_123_D2,1000,D2,123,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.3425294000003305,0.042299399999592424,Tie
+same_decoder,large_1000_seed_123_D2,1000,D2,123,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-3.5303086030035047,0.3520324000000983,0.042299399999592424,GA lower active time
+same_decoder,large_1000_seed_123_D4,1000,D4,123,7.0,append,Greedy Earliest,False,False,2,3,180,180,,,0.13446830000020782,0.02735900000016045,Both infeasible
+same_decoder,large_1000_seed_123_D4,1000,D4,123,21.0,append,Greedy Earliest,False,False,3,3,180,180,,,0.14114210000025196,0.02735900000016045,Both infeasible
+same_decoder,large_1000_seed_123_D4,1000,D4,123,42.0,append,Greedy Earliest,True,False,0,3,180,180,,,0.1408977999999479,0.02735900000016045,GA feasible only
+same_decoder,large_1000_seed_123_D4,1000,D4,123,123.0,append,Greedy Earliest,False,False,3,3,180,180,,,0.14093170000023747,0.02735900000016045,Both infeasible
+same_decoder,large_1000_seed_123_D4,1000,D4,123,2026.0,append,Greedy Earliest,False,False,3,3,180,180,,,0.13783169999987877,0.02735900000016045,Both infeasible
+same_decoder,large_1000_seed_123_D4,1000,D4,123,7.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.6813959000000978,0.05192760000045382,Tie
+same_decoder,large_1000_seed_123_D4,1000,D4,123,21.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-225.44186406800873,0.7306247999999869,0.05192760000045382,GA lower active time
+same_decoder,large_1000_seed_123_D4,1000,D4,123,42.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-115.402134931006,0.7010902000001806,0.05192760000045382,GA lower active time
+same_decoder,large_1000_seed_123_D4,1000,D4,123,123.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7627127999999175,0.05192760000045382,Tie
+same_decoder,large_1000_seed_123_D4,1000,D4,123,2026.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-64.90379687401582,0.7342231999996329,0.05192760000045382,GA lower active time
+same_decoder,large_1000_seed_123_D5,1000,D5,123,7.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.16468370000029608,0.028978899999856367,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,21.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.15709030000016355,0.028978899999856367,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,42.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.1503775000001042,0.028978899999856367,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,123.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,-0.3600593440060038,0.1631851000001916,0.028978899999856367,GA lower active time
+same_decoder,large_1000_seed_123_D5,1000,D5,123,2026.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.1694764000003488,0.028978899999856367,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,7.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.9984156000000439,0.06687779999992927,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,21.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,1.0100682000002053,0.06687779999992927,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,42.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.9838052000000062,0.06687779999992927,Tie
+same_decoder,large_1000_seed_123_D5,1000,D5,123,123.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,-17.758365440997295,1.0021850000002814,0.06687779999992927,GA lower active time
+same_decoder,large_1000_seed_123_D5,1000,D5,123,2026.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,1.1282529000000068,0.06687779999992927,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,7.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.1774689999997463,0.02833890000010797,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,21.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.1498372000000927,0.02833890000010797,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,42.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.14097339999989345,0.02833890000010797,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,123.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.121999599999981,0.02833890000010797,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,2026.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.20207859999982247,0.02833890000010797,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,7.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.2398256000001311,0.032505300000593706,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,21.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.22678270000005796,0.032505300000593706,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,42.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,-1.4551915228366852e-11,0.16583559999980935,0.032505300000593706,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,123.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.16219370000044364,0.032505300000593706,Tie
+same_decoder,large_1000_seed_456_D1,1000,D1,456,2026.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,-1.4551915228366852e-11,0.17031219999989844,0.032505300000593706,Tie
+same_decoder,large_1000_seed_456_D2,1000,D2,456,7.0,append,Greedy Earliest,False,False,34,34,174,174,,,0.12988240000004225,0.041509499999392574,Both infeasible
+same_decoder,large_1000_seed_456_D2,1000,D2,456,21.0,append,Greedy Earliest,False,False,34,34,174,174,,,0.1982680999999502,0.041509499999392574,Both infeasible
+same_decoder,large_1000_seed_456_D2,1000,D2,456,42.0,append,Greedy Earliest,False,False,23,34,174,174,,,0.2002812000000631,0.041509499999392574,Both infeasible
+same_decoder,large_1000_seed_456_D2,1000,D2,456,123.0,append,Greedy Earliest,False,False,34,34,174,174,,,0.27063749999979336,0.041509499999392574,Both infeasible
+same_decoder,large_1000_seed_456_D2,1000,D2,456,2026.0,append,Greedy Earliest,False,False,34,34,174,174,,,0.4614722000001166,0.041509499999392574,Both infeasible
+same_decoder,large_1000_seed_456_D2,1000,D2,456,7.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.5432267999999567,0.10420189999967988,Tie
+same_decoder,large_1000_seed_456_D2,1000,D2,456,21.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-78.32691768200311,0.6159592000003613,0.10420189999967988,GA lower active time
+same_decoder,large_1000_seed_456_D2,1000,D2,456,42.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.48773960000016814,0.10420189999967988,Tie
+same_decoder,large_1000_seed_456_D2,1000,D2,456,123.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.5702759999999216,0.10420189999967988,Tie
+same_decoder,large_1000_seed_456_D2,1000,D2,456,2026.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-122.90553831700527,0.47452990000010686,0.10420189999967988,GA lower active time
+same_decoder,large_1000_seed_456_D4,1000,D4,456,7.0,append,Greedy Earliest,False,False,17,19,174,174,,,0.15193090000002485,0.03459070000008069,Both infeasible
+same_decoder,large_1000_seed_456_D4,1000,D4,456,21.0,append,Greedy Earliest,False,False,18,19,174,174,,,0.14059199999974226,0.03459070000008069,Both infeasible
+same_decoder,large_1000_seed_456_D4,1000,D4,456,42.0,append,Greedy Earliest,False,False,16,19,174,174,,,0.20561039999984132,0.03459070000008069,Both infeasible
+same_decoder,large_1000_seed_456_D4,1000,D4,456,123.0,append,Greedy Earliest,False,False,18,19,174,174,,,0.20176189999983762,0.03459070000008069,Both infeasible
+same_decoder,large_1000_seed_456_D4,1000,D4,456,2026.0,append,Greedy Earliest,False,False,19,19,174,174,,,0.2159433000001627,0.03459070000008069,Both infeasible
+same_decoder,large_1000_seed_456_D4,1000,D4,456,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0313822999996773,0.08227490000035687,Tie
+same_decoder,large_1000_seed_456_D4,1000,D4,456,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-3.8184250659833197,1.2002290999998877,0.08227490000035687,GA lower active time
+same_decoder,large_1000_seed_456_D4,1000,D4,456,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.1311664999998357,0.08227490000035687,Tie
+same_decoder,large_1000_seed_456_D4,1000,D4,456,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0529692999998588,0.08227490000035687,Tie
+same_decoder,large_1000_seed_456_D4,1000,D4,456,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.4464333000000806,0.08227490000035687,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,7.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3093223000000762,0.055958299999929295,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,21.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.26774939999995695,0.055958299999929295,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,42.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.2538667999997415,0.055958299999929295,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,123.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3260389000001851,0.055958299999929295,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,2026.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3560205999997379,0.055958299999929295,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,7.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.6285506999997779,0.12186690000044109,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,21.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-52.202313700006926,2.0101543999999194,0.12186690000044109,GA lower active time
+same_decoder,large_1000_seed_456_D5,1000,D5,456,42.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,2.0794003000000885,0.12186690000044109,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,123.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.8321538999998666,0.12186690000044109,Tie
+same_decoder,large_1000_seed_456_D5,1000,D5,456,2026.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.640762999999879,0.12186690000044109,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,7.0,append,Greedy LPT,True,True,0,0,171,171,0.0,0.0,0.38858329999993657,0.058218099999521655,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,21.0,append,Greedy LPT,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.322513600000093,0.058218099999521655,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,42.0,append,Greedy LPT,True,True,0,0,171,171,0.0,-1.4551915228366852e-11,0.35701200000039535,0.058218099999521655,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,123.0,append,Greedy LPT,True,True,0,0,171,171,0.0,-1.4551915228366852e-11,0.23422819999996136,0.058218099999521655,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,2026.0,append,Greedy LPT,True,True,0,0,171,171,0.0,-1.4551915228366852e-11,0.29882499999985157,0.058218099999521655,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,7.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.31346450000000914,0.0622057999999015,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,21.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.4137206000000333,0.0622057999999015,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,42.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.40671759999986534,0.0622057999999015,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,123.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.4063065000000279,0.0622057999999015,Tie
+same_decoder,large_1000_seed_789_D1,1000,D1,789,2026.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.3504063000000315,0.0622057999999015,Tie
+same_decoder,large_1000_seed_789_D2,1000,D2,789,7.0,append,Greedy Earliest,False,False,34,34,175,175,,,0.31590639999967607,0.05852080000022397,Both infeasible
+same_decoder,large_1000_seed_789_D2,1000,D2,789,21.0,append,Greedy Earliest,False,False,34,34,175,175,,,0.32776349999994636,0.05852080000022397,Both infeasible
+same_decoder,large_1000_seed_789_D2,1000,D2,789,42.0,append,Greedy Earliest,False,False,34,34,175,175,,,0.34048440000015034,0.05852080000022397,Both infeasible
+same_decoder,large_1000_seed_789_D2,1000,D2,789,123.0,append,Greedy Earliest,False,False,34,34,175,175,,,0.32357120000006034,0.05852080000022397,Both infeasible
+same_decoder,large_1000_seed_789_D2,1000,D2,789,2026.0,append,Greedy Earliest,False,False,22,34,175,175,,,0.2674187000002348,0.05852080000022397,Both infeasible
+same_decoder,large_1000_seed_789_D2,1000,D2,789,7.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.6939714999998614,0.08496959999956744,Tie
+same_decoder,large_1000_seed_789_D2,1000,D2,789,21.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-34.76921833898814,0.8976805000002059,0.08496959999956744,GA lower active time
+same_decoder,large_1000_seed_789_D2,1000,D2,789,42.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.8454028999999537,0.08496959999956744,Tie
+same_decoder,large_1000_seed_789_D2,1000,D2,789,123.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.8442113999999492,0.08496959999956744,Tie
+same_decoder,large_1000_seed_789_D2,1000,D2,789,2026.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-34.9328075999947,0.9780590000000302,0.08496959999956744,GA lower active time
+same_decoder,large_1000_seed_789_D4,1000,D4,789,7.0,append,Greedy Earliest,False,False,17,19,175,175,,,0.3475876999996217,0.06337239999993471,Both infeasible
+same_decoder,large_1000_seed_789_D4,1000,D4,789,21.0,append,Greedy Earliest,False,False,15,19,175,175,,,0.3062987000002977,0.06337239999993471,Both infeasible
+same_decoder,large_1000_seed_789_D4,1000,D4,789,42.0,append,Greedy Earliest,False,False,14,19,175,175,,,0.40665560000024925,0.06337239999993471,Both infeasible
+same_decoder,large_1000_seed_789_D4,1000,D4,789,123.0,append,Greedy Earliest,False,False,15,19,175,175,,,0.3915057000003799,0.06337239999993471,Both infeasible
+same_decoder,large_1000_seed_789_D4,1000,D4,789,2026.0,append,Greedy Earliest,False,False,18,19,175,175,,,0.1788990999998532,0.06337239999993471,Both infeasible
+same_decoder,large_1000_seed_789_D4,1000,D4,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-48.771399064018624,1.4358517999999094,0.10894929999858505,GA lower active time
+same_decoder,large_1000_seed_789_D4,1000,D4,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-2.6528278140176553,1.5889704999999594,0.10894929999858505,GA lower active time
+same_decoder,large_1000_seed_789_D4,1000,D4,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.3458857999999054,0.10894929999858505,Tie
+same_decoder,large_1000_seed_789_D4,1000,D4,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.508772300000146,0.10894929999858505,Tie
+same_decoder,large_1000_seed_789_D4,1000,D4,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-39.80598315699899,1.6668727000001127,0.10894929999858505,GA lower active time
+same_decoder,large_1000_seed_789_D5,1000,D5,789,7.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.389192400000411,0.0694976000004317,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,21.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.3208670999997594,0.0694976000004317,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,42.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.38774599999987913,0.0694976000004317,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,123.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.4186379000002489,0.0694976000004317,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,2026.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,-1.2015728219994344,0.33808090000002267,0.0694976000004317,GA lower active time
+same_decoder,large_1000_seed_789_D5,1000,D5,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.2106604000000516,0.10825100000101884,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0427233000000342,0.10825100000101884,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.033910200000264,0.10825100000101884,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0490627999997741,0.10825100000101884,Tie
+same_decoder,large_1000_seed_789_D5,1000,D5,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-2.9580664909881307,1.1808139999998275,0.10825100000101884,GA lower active time
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,7.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.1675626999999622,0.0391514000002644,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,21.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.16994400000021415,0.0391514000002644,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,42.0,append,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.11655299999983981,0.0391514000002644,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,123.0,append,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.10980930000005173,0.0391514000002644,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,2026.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.1231166999996276,0.0391514000002644,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,7.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.15834429999995336,0.028140800000073796,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,21.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.1720300000001771,0.028140800000073796,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,42.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.17444010000008348,0.028140800000073796,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,123.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.15580010000030597,0.028140800000073796,Tie
+same_decoder,large_1000_seed_2026_D1,1000,D1,2026,2026.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.16955529999995633,0.028140800000073796,Tie
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,7.0,append,Greedy Earliest,False,False,48,50,176,176,,,0.13302410000005693,0.03588020000006509,Both infeasible
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,21.0,append,Greedy Earliest,False,False,48,50,176,176,,,0.1375263999998424,0.03588020000006509,Both infeasible
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,42.0,append,Greedy Earliest,False,False,44,50,176,176,,,0.14033770000014556,0.03588020000006509,Both infeasible
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,123.0,append,Greedy Earliest,False,False,49,50,176,176,,,0.1331064000000879,0.03588020000006509,Both infeasible
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,2026.0,append,Greedy Earliest,False,False,50,50,176,176,,,0.1450792000000547,0.03588020000006509,Both infeasible
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.309834900000169,0.04492059999938647,Tie
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,21.0,insertion,Greedy Least slack,True,True,0,0,175,176,-1.0,54.23456892000104,0.26786749999973836,0.04492059999938647,GA fewer trucks
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-26.333710662991507,0.3406297000001359,0.04492059999938647,GA lower active time
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-53.826557068983675,0.39339830000017173,0.04492059999938647,GA lower active time
+same_decoder,large_1000_seed_2026_D2,1000,D2,2026,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-170.2820691659872,0.3514455999998063,0.04492059999938647,GA lower active time
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,7.0,append,Greedy Earliest,False,False,33,33,176,176,,,0.14416750000009415,0.026529700000082812,Both infeasible
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,21.0,append,Greedy Earliest,False,False,32,33,176,176,,,0.1766443999999865,0.026529700000082812,Both infeasible
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,42.0,append,Greedy Earliest,False,False,30,33,176,176,,,0.14765470000020287,0.026529700000082812,Both infeasible
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,123.0,append,Greedy Earliest,False,False,32,33,176,176,,,0.1833865000003243,0.026529700000082812,Both infeasible
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,2026.0,append,Greedy Earliest,False,False,33,33,176,176,,,0.14905819999967207,0.026529700000082812,Both infeasible
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-72.52105887398648,0.6938417000001209,0.054946700000527926,GA lower active time
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,21.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-54.743517594994046,0.8059570000000349,0.054946700000527926,GA lower active time
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.7357366999999613,0.054946700000527926,Tie
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.7842021000001296,0.054946700000527926,Tie
+same_decoder,large_1000_seed_2026_D4,1000,D4,2026,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-72.28977698797826,0.7926382000000558,0.054946700000527926,GA lower active time
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,7.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.1597882999999456,0.029390800000328454,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,21.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.17032930000004853,0.029390800000328454,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,42.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.16073400000004767,0.029390800000328454,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,123.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.16139839999959804,0.029390800000328454,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,2026.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.1582127000001492,0.029390800000328454,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,7.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.9888452000000143,0.063958000000639,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,21.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,-22.163792357998318,1.0569970000001376,0.063958000000639,GA lower active time
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,42.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.2939182999998593,0.063958000000639,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,123.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.2960069999999178,0.063958000000639,Tie
+same_decoder,large_1000_seed_2026_D5,1000,D5,2026,2026.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.381179500000144,0.063958000000639,Tie
+best_both_decoders,large_1000_seed_42,1000,D3,42,7.0,append,Greedy Least slack,False,False,27,2,175,175,,,0.13489299999992,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,21.0,append,Greedy Least slack,False,False,27,2,175,175,,,0.14128549999986717,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,42.0,append,Greedy Least slack,False,False,23,2,175,175,,,0.1438425000001189,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,123.0,append,Greedy Least slack,False,False,20,2,175,175,,,0.1337373999999727,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,2026.0,append,Greedy Least slack,False,False,25,2,175,175,,,0.13553079999974216,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,7.0,insertion,Greedy Least slack,False,False,1,2,175,175,,,0.648885799999789,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,21.0,insertion,Greedy Least slack,False,False,2,2,175,175,,,0.6975376000000324,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,42.0,insertion,Greedy Least slack,True,False,0,2,175,175,,,0.6665281999999024,0.052470500000254106,GA feasible only
+best_both_decoders,large_1000_seed_42,1000,D3,42,123.0,insertion,Greedy Least slack,False,False,2,2,175,175,,,0.6773333999999522,0.052470500000254106,Both infeasible
+best_both_decoders,large_1000_seed_42,1000,D3,42,2026.0,insertion,Greedy Least slack,True,False,0,2,175,175,,,0.685995400000138,0.052470500000254106,GA feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,7.0,append,Greedy Least slack,False,True,10,0,180,178,,,0.13952059999974153,0.0543427999996311,Greedy feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,21.0,append,Greedy Least slack,False,True,10,0,180,178,,,0.14591100000006918,0.0543427999996311,Greedy feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,42.0,append,Greedy Least slack,False,True,5,0,180,178,,,0.14858300000014424,0.0543427999996311,Greedy feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,123.0,append,Greedy Least slack,False,True,9,0,180,178,,,0.15401769999971293,0.0543427999996311,Greedy feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,2026.0,append,Greedy Least slack,False,True,9,0,180,178,,,0.15062870000019757,0.0543427999996311,Greedy feasible only
+best_both_decoders,large_1000_seed_123,1000,D3,123,7.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7682918999998947,0.0543427999996311,Tie
+best_both_decoders,large_1000_seed_123,1000,D3,123,21.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-278.06034584899317,0.8853509000000486,0.0543427999996311,GA lower active time
+best_both_decoders,large_1000_seed_123,1000,D3,123,42.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-313.0344794590055,0.7028636999998525,0.0543427999996311,GA lower active time
+best_both_decoders,large_1000_seed_123,1000,D3,123,123.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7280036000001928,0.0543427999996311,Tie
+best_both_decoders,large_1000_seed_123,1000,D3,123,2026.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-311.9623271219898,0.6890889999999672,0.0543427999996311,GA lower active time
+best_both_decoders,large_1000_seed_456,1000,D3,456,7.0,append,Greedy Least slack,False,True,18,0,174,174,,,0.16742370000019946,0.052658700000392855,Greedy feasible only
+best_both_decoders,large_1000_seed_456,1000,D3,456,21.0,append,Greedy Least slack,False,True,21,0,174,174,,,0.13935470000023997,0.052658700000392855,Greedy feasible only
+best_both_decoders,large_1000_seed_456,1000,D3,456,42.0,append,Greedy Least slack,False,True,15,0,174,174,,,0.14192140000022846,0.052658700000392855,Greedy feasible only
+best_both_decoders,large_1000_seed_456,1000,D3,456,123.0,append,Greedy Least slack,False,True,16,0,174,174,,,0.14131489999999758,0.052658700000392855,Greedy feasible only
+best_both_decoders,large_1000_seed_456,1000,D3,456,2026.0,append,Greedy Least slack,False,True,20,0,174,174,,,0.13950470000008863,0.052658700000392855,Greedy feasible only
+best_both_decoders,large_1000_seed_456,1000,D3,456,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.6625533999999789,0.052658700000392855,Tie
+best_both_decoders,large_1000_seed_456,1000,D3,456,21.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-34.15101315599168,0.7271445999999742,0.052658700000392855,GA fewer trucks
+best_both_decoders,large_1000_seed_456,1000,D3,456,42.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-163.23059756599832,0.7225766999999905,0.052658700000392855,GA fewer trucks
+best_both_decoders,large_1000_seed_456,1000,D3,456,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-64.71583908199682,0.7886318999999276,0.052658700000392855,GA lower active time
+best_both_decoders,large_1000_seed_456,1000,D3,456,2026.0,insertion,Greedy Least slack,True,True,0,0,173,174,-1.0,-95.31594059898634,0.729913900000156,0.052658700000392855,GA fewer trucks
+best_both_decoders,large_1000_seed_789,1000,D3,789,7.0,append,Greedy Least slack,False,True,17,0,175,174,,,0.20416310000018711,0.050203700000110985,Greedy feasible only
+best_both_decoders,large_1000_seed_789,1000,D3,789,21.0,append,Greedy Least slack,False,True,22,0,175,174,,,0.1401887000001807,0.050203700000110985,Greedy feasible only
+best_both_decoders,large_1000_seed_789,1000,D3,789,42.0,append,Greedy Least slack,False,True,14,0,175,174,,,0.14045579999992697,0.050203700000110985,Greedy feasible only
+best_both_decoders,large_1000_seed_789,1000,D3,789,123.0,append,Greedy Least slack,False,True,4,0,175,174,,,0.13617180000028384,0.050203700000110985,Greedy feasible only
+best_both_decoders,large_1000_seed_789,1000,D3,789,2026.0,append,Greedy Least slack,False,True,23,0,175,174,,,0.14220930000010412,0.050203700000110985,Greedy feasible only
+best_both_decoders,large_1000_seed_789,1000,D3,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.7057141000000229,0.050203700000110985,Tie
+best_both_decoders,large_1000_seed_789,1000,D3,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-115.32885420098319,0.7396195000001171,0.050203700000110985,GA lower active time
+best_both_decoders,large_1000_seed_789,1000,D3,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-303.00854013599746,0.7467749000002186,0.050203700000110985,GA lower active time
+best_both_decoders,large_1000_seed_789,1000,D3,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-296.0617737380089,0.7401469000001271,0.050203700000110985,GA lower active time
+best_both_decoders,large_1000_seed_789,1000,D3,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.7276745999997729,0.050203700000110985,Tie
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,7.0,append,Greedy Least slack,False,False,39,3,176,176,,,0.14028220000000147,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,21.0,append,Greedy Least slack,False,False,40,3,176,176,,,0.13957730000038282,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,42.0,append,Greedy Least slack,False,False,29,3,176,176,,,0.1379111000001103,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,123.0,append,Greedy Least slack,False,False,37,3,176,176,,,0.13786919999984093,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,2026.0,append,Greedy Least slack,False,False,38,3,176,176,,,0.13919339999984004,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,7.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.5896422000000712,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,21.0,insertion,Greedy Least slack,False,False,2,3,176,176,,,0.7049943000001804,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,42.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.6580842000003031,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,123.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.7031349999997474,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_2026,1000,D3,2026,2026.0,insertion,Greedy Least slack,False,False,3,3,176,176,,,0.6822188999999526,0.05043629999954646,Both infeasible
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,7.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.11876000000029308,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,21.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.12140670000007958,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,42.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.11957930000016859,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,123.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.11232490000020334,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,2026.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.11811150000039561,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,7.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.15357270000004064,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,21.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.15986279999970066,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,42.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.15764760000001843,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,123.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.1580554000001939,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D1,1000,D1,42,2026.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,-1.4551915228366852e-11,0.16358480000008058,0.030151699999350967,Tie
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,7.0,append,Greedy Least slack,False,True,37,0,175,175,,,0.12419180000006236,0.03959889999987354,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,21.0,append,Greedy Least slack,False,True,37,0,175,175,,,0.12630220000028203,0.03959889999987354,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,42.0,append,Greedy Least slack,False,True,34,0,175,175,,,0.12765019999960714,0.03959889999987354,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,123.0,append,Greedy Least slack,False,True,37,0,175,175,,,0.12411939999992683,0.03959889999987354,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,2026.0,append,Greedy Least slack,False,True,37,0,175,175,,,0.12615599999980986,0.03959889999987354,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,7.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.29594719999977315,0.03959889999987354,Tie
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,21.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-1.4551915228366852e-11,0.37396269999999276,0.03959889999987354,Tie
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,42.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.34538019999990865,0.03959889999987354,Tie
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,123.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.39236860000028173,0.03959889999987354,Tie
+best_both_decoders,large_1000_seed_42_D2,1000,D2,42,2026.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-102.12534693500493,0.4176223999998001,0.03959889999987354,GA lower active time
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,7.0,append,Greedy Least slack,False,True,21,0,175,175,,,0.14734499999985928,0.05188069999940126,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,21.0,append,Greedy Least slack,False,True,20,0,175,175,,,0.15119689999983166,0.05188069999940126,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,42.0,append,Greedy Least slack,False,True,15,0,175,175,,,0.21769859999994878,0.05188069999940126,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,123.0,append,Greedy Least slack,False,True,16,0,175,175,,,0.16038959999968938,0.05188069999940126,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,2026.0,append,Greedy Least slack,False,True,21,0,175,175,,,0.15208919999986392,0.05188069999940126,Greedy feasible only
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,7.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.6658148999999867,0.05188069999940126,Tie
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,21.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-11.331172696009162,0.8851213999996617,0.05188069999940126,GA lower active time
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,42.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-27.708443848008756,0.7574374000000716,0.05188069999940126,GA lower active time
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,123.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,0.0,0.8354094999999688,0.05188069999940126,Tie
+best_both_decoders,large_1000_seed_42_D4,1000,D4,42,2026.0,insertion,Greedy Least slack,True,True,0,0,175,175,0.0,-36.16187428998819,0.803673599999911,0.05188069999940126,GA lower active time
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,7.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.16858449999972436,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,21.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14452540000002045,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,42.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14398119999987102,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,123.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14896390000012616,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,2026.0,append,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.14606030000004466,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,7.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9288821000000098,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,21.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9509253999999601,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,42.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,1.0512128999998822,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,123.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9807865000002494,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_42_D5,1000,D5,42,2026.0,insertion,Greedy LPT,True,True,0,0,174,174,0.0,0.0,0.9843914999996741,0.028752499999427528,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,7.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.13398499999993874,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,21.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.11795019999999568,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,42.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.11866620000000694,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,123.0,append,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.11032060000025012,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,2026.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.1154593000001114,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,7.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.1584416999999121,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,21.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.17142890000013722,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,42.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-1.4551915228366852e-11,0.17462109999996756,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,123.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.1493046000000504,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D1,1000,D1,123,2026.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-2.9103830456733704e-11,0.16604529999995066,0.02621339999996053,Tie
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,7.0,append,Greedy Least slack,False,True,34,0,180,176,,,0.1278164000000288,0.042299399999592424,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,21.0,append,Greedy Least slack,False,True,34,0,180,176,,,0.1313074000004235,0.042299399999592424,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,42.0,append,Greedy Least slack,False,True,31,0,180,176,,,0.12779440000031173,0.042299399999592424,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,123.0,append,Greedy Least slack,False,True,34,0,180,176,,,0.1323259999999209,0.042299399999592424,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,2026.0,append,Greedy Least slack,False,True,34,0,180,176,,,0.12946550000015122,0.042299399999592424,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.29708350000009887,0.042299399999592424,Tie
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,21.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-13.878456024991465,0.3440752999999859,0.042299399999592424,GA lower active time
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.31273079999982656,0.042299399999592424,Tie
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.3425294000003305,0.042299399999592424,Tie
+best_both_decoders,large_1000_seed_123_D2,1000,D2,123,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-3.5303086030035047,0.3520324000000983,0.042299399999592424,GA lower active time
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,7.0,append,Greedy Least slack,False,True,2,0,180,178,,,0.13446830000020782,0.05192760000045382,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,21.0,append,Greedy Least slack,False,True,3,0,180,178,,,0.14114210000025196,0.05192760000045382,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,42.0,append,Greedy Least slack,True,True,0,0,180,178,2.0,477.840043580989,0.1408977999999479,0.05192760000045382,Greedy fewer trucks
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,123.0,append,Greedy Least slack,False,True,3,0,180,178,,,0.14093170000023747,0.05192760000045382,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,2026.0,append,Greedy Least slack,False,True,3,0,180,178,,,0.13783169999987877,0.05192760000045382,Greedy feasible only
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,7.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.6813959000000978,0.05192760000045382,Tie
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,21.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-225.44186406800873,0.7306247999999869,0.05192760000045382,GA lower active time
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,42.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-115.402134931006,0.7010902000001806,0.05192760000045382,GA lower active time
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,123.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,0.0,0.7627127999999175,0.05192760000045382,Tie
+best_both_decoders,large_1000_seed_123_D4,1000,D4,123,2026.0,insertion,Greedy Least slack,True,True,0,0,178,178,0.0,-64.90379687401582,0.7342231999996329,0.05192760000045382,GA lower active time
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,7.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.16468370000029608,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,21.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.15709030000016355,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,42.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.1503775000001042,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,123.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,-0.3600593440060038,0.1631851000001916,0.028978899999856367,GA lower active time
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,2026.0,append,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.1694764000003488,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,7.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.9984156000000439,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,21.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,1.0100682000002053,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,42.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,0.9838052000000062,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,123.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,-17.758365440997295,1.0021850000002814,0.028978899999856367,GA lower active time
+best_both_decoders,large_1000_seed_123_D5,1000,D5,123,2026.0,insertion,Greedy Least slack,True,True,0,0,179,179,0.0,0.0,1.1282529000000068,0.028978899999856367,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,7.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.1774689999997463,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,21.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.1498372000000927,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,42.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.14097339999989345,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,123.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.121999599999981,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,2026.0,append,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.20207859999982247,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,7.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.2398256000001311,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,21.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.22678270000005796,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,42.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,-1.4551915228366852e-11,0.16583559999980935,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,123.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,0.0,0.16219370000044364,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D1,1000,D1,456,2026.0,insertion,Greedy LPT,True,True,0,0,170,170,0.0,-1.4551915228366852e-11,0.17031219999989844,0.02833890000010797,Tie
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,7.0,append,Greedy Least slack,False,True,34,0,174,173,,,0.12988240000004225,0.10420189999967988,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,21.0,append,Greedy Least slack,False,True,34,0,174,173,,,0.1982680999999502,0.10420189999967988,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,42.0,append,Greedy Least slack,False,True,23,0,174,173,,,0.2002812000000631,0.10420189999967988,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,123.0,append,Greedy Least slack,False,True,34,0,174,173,,,0.27063749999979336,0.10420189999967988,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,2026.0,append,Greedy Least slack,False,True,34,0,174,173,,,0.4614722000001166,0.10420189999967988,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,7.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.5432267999999567,0.10420189999967988,Tie
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,21.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-78.32691768200311,0.6159592000003613,0.10420189999967988,GA lower active time
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,42.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.48773960000016814,0.10420189999967988,Tie
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,123.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.5702759999999216,0.10420189999967988,Tie
+best_both_decoders,large_1000_seed_456_D2,1000,D2,456,2026.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-122.90553831700527,0.47452990000010686,0.10420189999967988,GA lower active time
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,7.0,append,Greedy Least slack,False,True,17,0,174,174,,,0.15193090000002485,0.08227490000035687,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,21.0,append,Greedy Least slack,False,True,18,0,174,174,,,0.14059199999974226,0.08227490000035687,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,42.0,append,Greedy Least slack,False,True,16,0,174,174,,,0.20561039999984132,0.08227490000035687,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,123.0,append,Greedy Least slack,False,True,18,0,174,174,,,0.20176189999983762,0.08227490000035687,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,2026.0,append,Greedy Least slack,False,True,19,0,174,174,,,0.2159433000001627,0.08227490000035687,Greedy feasible only
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0313822999996773,0.08227490000035687,Tie
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-3.8184250659833197,1.2002290999998877,0.08227490000035687,GA lower active time
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.1311664999998357,0.08227490000035687,Tie
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0529692999998588,0.08227490000035687,Tie
+best_both_decoders,large_1000_seed_456_D4,1000,D4,456,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.4464333000000806,0.08227490000035687,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,7.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3093223000000762,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,21.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.26774939999995695,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,42.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.2538667999997415,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,123.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3260389000001851,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,2026.0,append,Greedy LPT,True,True,0,0,173,173,0.0,0.0,0.3560205999997379,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,7.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.6285506999997779,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,21.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,-52.202313700006926,2.0101543999999194,0.055958299999929295,GA lower active time
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,42.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,2.0794003000000885,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,123.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.8321538999998666,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_456_D5,1000,D5,456,2026.0,insertion,Greedy LPT,True,True,0,0,173,173,0.0,0.0,1.640762999999879,0.055958299999929295,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,7.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.38858329999993657,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,21.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,2.9103830456733704e-11,0.322513600000093,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,42.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.35701200000039535,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,123.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.23422819999996136,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,2026.0,append,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.29882499999985157,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,7.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.31346450000000914,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,21.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,1.4551915228366852e-11,0.4137206000000333,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,42.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.40671759999986534,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,123.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.4063065000000279,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D1,1000,D1,789,2026.0,insertion,Greedy Longest outbound,True,True,0,0,171,171,0.0,0.0,0.3504063000000315,0.0622057999999015,Tie
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,7.0,append,Greedy Least slack,False,True,34,0,175,173,,,0.31590639999967607,0.08496959999956744,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,21.0,append,Greedy Least slack,False,True,34,0,175,173,,,0.32776349999994636,0.08496959999956744,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,42.0,append,Greedy Least slack,False,True,34,0,175,173,,,0.34048440000015034,0.08496959999956744,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,123.0,append,Greedy Least slack,False,True,34,0,175,173,,,0.32357120000006034,0.08496959999956744,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,2026.0,append,Greedy Least slack,False,True,22,0,175,173,,,0.2674187000002348,0.08496959999956744,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,7.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.6939714999998614,0.08496959999956744,Tie
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,21.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-34.76921833898814,0.8976805000002059,0.08496959999956744,GA lower active time
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,42.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.8454028999999537,0.08496959999956744,Tie
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,123.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,0.0,0.8442113999999492,0.08496959999956744,Tie
+best_both_decoders,large_1000_seed_789_D2,1000,D2,789,2026.0,insertion,Greedy Least slack,True,True,0,0,173,173,0.0,-34.9328075999947,0.9780590000000302,0.08496959999956744,GA lower active time
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,7.0,append,Greedy Least slack,False,True,17,0,175,174,,,0.3475876999996217,0.10894929999858505,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,21.0,append,Greedy Least slack,False,True,15,0,175,174,,,0.3062987000002977,0.10894929999858505,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,42.0,append,Greedy Least slack,False,True,14,0,175,174,,,0.40665560000024925,0.10894929999858505,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,123.0,append,Greedy Least slack,False,True,15,0,175,174,,,0.3915057000003799,0.10894929999858505,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,2026.0,append,Greedy Least slack,False,True,18,0,175,174,,,0.1788990999998532,0.10894929999858505,Greedy feasible only
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-48.771399064018624,1.4358517999999094,0.10894929999858505,GA lower active time
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-2.6528278140176553,1.5889704999999594,0.10894929999858505,GA lower active time
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.3458857999999054,0.10894929999858505,Tie
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.508772300000146,0.10894929999858505,Tie
+best_both_decoders,large_1000_seed_789_D4,1000,D4,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-39.80598315699899,1.6668727000001127,0.10894929999858505,GA lower active time
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,7.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.389192400000411,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,21.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.3208670999997594,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,42.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.38774599999987913,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,123.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,0.4186379000002489,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,2026.0,append,Greedy Least slack,True,True,0,0,174,174,0.0,-1.2015728219994344,0.33808090000002267,0.0694976000004317,GA lower active time
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,7.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.2106604000000516,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,21.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0427233000000342,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,42.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.033910200000264,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,123.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,0.0,1.0490627999997741,0.0694976000004317,Tie
+best_both_decoders,large_1000_seed_789_D5,1000,D5,789,2026.0,insertion,Greedy Least slack,True,True,0,0,174,174,0.0,-2.9580664909881307,1.1808139999998275,0.0694976000004317,GA lower active time
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,7.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.1675626999999622,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,21.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.16994400000021415,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,42.0,append,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.11655299999983981,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,123.0,append,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.10980930000005173,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,2026.0,append,Greedy LPT,True,True,0,0,172,172,0.0,1.4551915228366852e-11,0.1231166999996276,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,7.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.15834429999995336,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,21.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.1720300000001771,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,42.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,2.9103830456733704e-11,0.17444010000008348,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,123.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.15580010000030597,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D1,1000,D1,2026,2026.0,insertion,Greedy LPT,True,True,0,0,172,172,0.0,0.0,0.16955529999995633,0.0391514000002644,Tie
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,7.0,append,Greedy Least slack,False,True,48,0,176,176,,,0.13302410000005693,0.04492059999938647,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,21.0,append,Greedy Least slack,False,True,48,0,176,176,,,0.1375263999998424,0.04492059999938647,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,42.0,append,Greedy Least slack,False,True,44,0,176,176,,,0.14033770000014556,0.04492059999938647,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,123.0,append,Greedy Least slack,False,True,49,0,176,176,,,0.1331064000000879,0.04492059999938647,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,2026.0,append,Greedy Least slack,False,True,50,0,176,176,,,0.1450792000000547,0.04492059999938647,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.309834900000169,0.04492059999938647,Tie
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,21.0,insertion,Greedy Least slack,True,True,0,0,175,176,-1.0,54.23456892000104,0.26786749999973836,0.04492059999938647,GA fewer trucks
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-26.333710662991507,0.3406297000001359,0.04492059999938647,GA lower active time
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-53.826557068983675,0.39339830000017173,0.04492059999938647,GA lower active time
+best_both_decoders,large_1000_seed_2026_D2,1000,D2,2026,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-170.2820691659872,0.3514455999998063,0.04492059999938647,GA lower active time
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,7.0,append,Greedy Least slack,False,True,33,0,176,176,,,0.14416750000009415,0.054946700000527926,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,21.0,append,Greedy Least slack,False,True,32,0,176,176,,,0.1766443999999865,0.054946700000527926,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,42.0,append,Greedy Least slack,False,True,30,0,176,176,,,0.14765470000020287,0.054946700000527926,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,123.0,append,Greedy Least slack,False,True,32,0,176,176,,,0.1833865000003243,0.054946700000527926,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,2026.0,append,Greedy Least slack,False,True,33,0,176,176,,,0.14905819999967207,0.054946700000527926,Greedy feasible only
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,7.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-72.52105887398648,0.6938417000001209,0.054946700000527926,GA lower active time
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,21.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-54.743517594994046,0.8059570000000349,0.054946700000527926,GA lower active time
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,42.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.7357366999999613,0.054946700000527926,Tie
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,123.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,0.0,0.7842021000001296,0.054946700000527926,Tie
+best_both_decoders,large_1000_seed_2026_D4,1000,D4,2026,2026.0,insertion,Greedy Least slack,True,True,0,0,176,176,0.0,-72.28977698797826,0.7926382000000558,0.054946700000527926,GA lower active time
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,7.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.1597882999999456,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,21.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.17032930000004853,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,42.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.16073400000004767,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,123.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.16139839999959804,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,2026.0,append,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.1582127000001492,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,7.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,0.9888452000000143,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,21.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,-22.163792357998318,1.0569970000001376,0.029390800000328454,GA lower active time
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,42.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.2939182999998593,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,123.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.2960069999999178,0.029390800000328454,Tie
+best_both_decoders,large_1000_seed_2026_D5,1000,D5,2026,2026.0,insertion,Greedy LPT,True,True,0,0,175,175,0.0,0.0,1.381179500000144,0.029390800000328454,Tie

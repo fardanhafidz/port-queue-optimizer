@@ -46,9 +46,11 @@ def validate_instance(orders, vehicles, schedule, travel, config):
     require((earliest <= latest).all() and (latest <= horizon + tolerance).all(), "Time window di luar horizon atau terbalik.")
     widths = latest - earliest
     full_window = np.isclose(earliest, 0, rtol=0, atol=tolerance) & np.isclose(latest, horizon, rtol=0, atol=tolerance)
+    restricted = widths[~full_window]
+    width = config["time_window_width_min"]
     require(
-        np.isclose(widths[~full_window], config["time_window_width_min"], rtol=0, atol=tolerance).all()
-        and int((~full_window).sum()) == round(len(orders) * config["time_window_coverage"]),
+        len(restricted) == round(len(orders) * config["time_window_coverage"])
+        and (not len(restricted) or (width is not None and np.isclose(restricted, width, rtol=0, atol=tolerance).all())),
         "Lebar atau coverage time window berbeda dari konfigurasi.",
     )
     require(vehicles["shift_start_min"].eq(0).all() and vehicles["shift_end_min"].eq(horizon).all(), "Shift kendaraan tidak sesuai horizon.")

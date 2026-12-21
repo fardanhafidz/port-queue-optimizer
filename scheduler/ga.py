@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from time import perf_counter
 from typing import Iterable
 
 import numpy as np
@@ -21,6 +22,7 @@ class GAConfig:
     mutation_probability: float = 0.1
     elitism: int = 2
     patience: int = 50
+    mutation_swaps: int = 1
 
 
 @dataclass
@@ -116,13 +118,15 @@ def order_crossover(
 def swap_mutation(
     chromosome: tuple[int, ...],
     rng: np.random.Generator,
+    swaps: int = 1,
 ) -> tuple[int, ...]:
     n = len(chromosome)
     if n < 2:
         return chromosome
-    a, b = (int(x) for x in rng.choice(n, size=2, replace=False))
     child = list(chromosome)
-    child[a], child[b] = child[b], child[a]
+    for _ in range(swaps):
+        a, b = (int(x) for x in rng.choice(n, size=2, replace=False))
+        child[a], child[b] = child[b], child[a]
     return tuple(child)
 
 
@@ -137,23 +141,16 @@ def _tournament(
     return population[int(best_index)]
 
 
-def _fitness_value(
-    instance: Instance,
-    chromosome: tuple[int, ...],
-    mode: str,
-    cache: dict[tuple[int, ...], tuple[int, int, int, float]],
-) -> tuple[int, int, int, float]:
-    key = tuple(chromosome)
-    if key not in cache:
-        cache[key] = decode_fitness(instance, key, mode=mode)
-    return cache[key]
-
-
 def run_ga(
     instance: Instance,
     config: GAConfig,
     seed: int,
     mode: str = "append",
+    *,
+    fitness_evaluator=None,
+    schedule_decoder=None,
+    trace: bool = False,
+    max_runtime_sec: float | None = None,
 ) -> GAResult:
     """Run one independent GA run and return the best decoded schedule."""
     if config.population_size < 1:
@@ -168,14 +165,23 @@ def run_ga(
         raise ValueError("elitism must be non-negative")
     if config.tournament_size < 1:
         raise ValueError("tournament_size must be positive")
+    if config.mutation_swaps < 1:
+        raise ValueError("mutation_swaps must be positive")
 
+    start_time = perf_counter()
     rng = np.random.default_rng(seed)
     population = initial_population(instance, config.population_size, rng)
     cache: dict[tuple[int, ...], tuple[int, int, int, float]] = {}
-    fitnesses = [
-        _fitness_value(instance, chromosome, mode, cache)
-        for chromosome in population
-    ]
+    if fitness_evaluator is None:
+        def fitness_evaluator(chromosome):
+            return decode_fitness(instance, chromosome, mode=mode)
+
+    def fitness(chromosome):
+        if chromosome not in cache:
+            cache[chromosome] = fitness_evaluator(chromosome)
+        return cache[chromosome]
+
+    fitnesses = [fitness(chromosome) for chromosome in population]
 
     best_index = min(
         range(len(population)),
@@ -205,10 +211,20 @@ def run_ga(
                 "feasible_ratio": len(feasible) / len(fitnesses),
             }
         )
+        if trace:
+            history[-1].update(
+                elapsed_sec=perf_counter() - start_time,
+                fitness_requests=(generation + 1) * len(population),
+                unique_evaluations=len(cache),
+                unique_chromosome_ratio=len(set(population)) / len(population),
+                mean_hamming_to_best=float(np.mean(np.asarray(population) != best_chromosome)),
+            )
 
     record(0)
 
     for generation in range(1, config.generations + 1):
+        if max_runtime_sec is not None and perf_counter() - start_time >= max_runtime_sec:
+            break
         elite_count = min(config.elitism, config.population_size)
         order = sorted(
             range(len(population)),
@@ -228,14 +244,11 @@ def run_ga(
             else:
                 child = parent_a
             if rng.random() < config.mutation_probability:
-                child = swap_mutation(child, rng)
+                child = swap_mutation(child, rng, config.mutation_swaps)
             next_population.append(child)
 
         population = next_population
-        fitnesses = [
-            _fitness_value(instance, chromosome, mode, cache)
-            for chromosome in population
-        ]
+        fitnesses = [fitness(chromosome) for chromosome in population]
 
         current_index = min(
             range(len(population)),
@@ -254,7 +267,10 @@ def run_ga(
         if config.patience > 0 and no_improvement >= config.patience:
             break
 
-    best_schedule = decode(instance, best_chromosome, mode=mode)
+    best_schedule = (
+        decode(instance, best_chromosome, mode=mode)
+        if schedule_decoder is None else schedule_decoder(best_chromosome)
+    )
     return GAResult(
         seed=seed,
         best_chromosome=best_chromosome,
